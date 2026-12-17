@@ -12,7 +12,8 @@ reviews:
   auto_review:
     # Every pull request is reviewed automatically, including low-risk ones.
     # "!skip-review" excludes labeled pull requests; it is not an allowlist.
-    enabled: true
+    # On-demand only (@coderabbitai review), per Haim, Dec 17 2026.
+    enabled: false
     drafts: false
     ignore_usernames:
       - "dependabot[bot]"
