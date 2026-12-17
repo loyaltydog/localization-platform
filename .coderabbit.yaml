@@ -10,10 +10,13 @@ reviews:
     - "!**/*.pyc"
     - "!packages/i18n/locales/**/*.json"
   auto_review:
-    # Every pull request is reviewed automatically, including low-risk ones.
+    # Reviews are on-demand only (@coderabbitai review), including for low-risk pull requests.
     # "!skip-review" excludes labeled pull requests; it is not an allowlist.
-    enabled: true
+    # On-demand only (@coderabbitai review), per Haim, Dec 17 2026.
+    enabled: false
     drafts: false
+    # Re-review each new push once a review is underway.
+    auto_incremental_review: false
     ignore_usernames:
       - "dependabot[bot]"
       - "renovate[bot]"
