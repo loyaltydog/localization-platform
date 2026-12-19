@@ -3794,6 +3794,12 @@
       "save": "Guardar",
       "saveAndClose": "Guardar y Cerrar",
       "cancel": "Cancelar"
+    },
+    "validation": {
+      "heading": "Corrige estos campos antes de guardar:",
+      "fieldValue": "Usa texto, un número o una fecha.",
+      "stamps": "Usa un número par del 2 al 12.",
+      "invalidChoice": "Elige una de las siguientes opciones: {{options}}."
     }
   },
   "offerDesign": {

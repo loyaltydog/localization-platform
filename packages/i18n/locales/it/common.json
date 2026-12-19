@@ -3804,6 +3804,12 @@
       "save": "Salva",
       "saveAndClose": "Salva e chiudi",
       "cancel": "Annulla"
+    },
+    "validation": {
+      "heading": "Correggi questi campi prima di salvare:",
+      "fieldValue": "Usa testo, un numero o una data.",
+      "stamps": "Usa un numero pari da 2 a 12.",
+      "invalidChoice": "Scegli una delle seguenti opzioni: {{options}}."
     }
   },
   "offerDesign": {

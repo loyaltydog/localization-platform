@@ -3794,6 +3794,12 @@
       "save": "Enregistrer",
       "saveAndClose": "Enregistrer et fermer",
       "cancel": "Annuler"
+    },
+    "validation": {
+      "heading": "Corrigez ces champs avant d'enregistrer :",
+      "fieldValue": "Utilisez du texte, un nombre ou une date.",
+      "stamps": "Utilisez un nombre pair de 2 à 12.",
+      "invalidChoice": "Choisissez l'une des options suivantes : {{options}}."
     }
   },
   "offerDesign": {
