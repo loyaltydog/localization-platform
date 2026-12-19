@@ -107,7 +107,7 @@
   "abort": "Abortar",
   "askAboutLoyalty": "Pergunte sobre seu programa de fidelidade...",
   "retry": "Repetir",
-  "welcomeAdvisor": "Bem-vindo ao seu Loyalty Dog AI Business Advisor!",
+  "welcomeAdvisor": "Bem-vindo ao seu Consultor de Negócios com IA da Loyalty Dog!",
   "analyzedData": "Analisei seus dados de transação e estou pronto para ajudá-lo a otimizar seu programa de fidelidade.",
   "performanceAnalysis": "Análise de desempenho - Como está o desempenho do seu programa de fidelidade",
   "campaignRecommendations": "Recomendações de campanhas - Vendas de aniversários, cartões perfurados, promoções de feriados",
@@ -127,13 +127,13 @@
   },
   "giftCard": {
     "sms": {
-      "cardSold": "Seu cartão presente de {{currency}}{{amount}} está pronto! Cartão: {{cardNumber}}, Código: {{securityCode}}. Use em {{merchantName}}.",
-      "cardRedeemed": "{{currency}}{{amount}} resgatados do seu cartão presente terminando em {{lastFour}}. Saldo restante: {{currency}}{{remaining}}.",
+      "cardSold": "Seu cartão-presente de {{currency}}{{amount}} está pronto! Cartão: {{cardNumber}}, Código: {{securityCode}}. Use em {{merchantName}}.",
+      "cardRedeemed": "{{currency}}{{amount}} resgatados do seu cartão-presente terminando em {{lastFour}}. Saldo restante: {{currency}}{{remaining}}.",
       "balanceCheck": "Cartão presente •••• {{lastFour}} — Saldo: {{currency}}{{balance}}. Expira em: {{expiryDate}}.",
-      "cardExpiringSoon": "Seu cartão presente terminando em {{lastFour}} expira em {{days}} dias. Saldo: {{currency}}{{balance}}. Use logo!",
-      "cardActivated": "Seu cartão presente de {{currency}}{{amount}} está ativo. Cartão: {{cardNumber}}, Código: {{securityCode}}.",
-      "cardTopUp": "{{currency}}{{amount}} adicionados ao cartão presente terminando em {{lastFour}}. Novo saldo: {{currency}}{{balance}}.",
-      "cardConsolidated": "{{count}} cartões presentes unidos. Novo cartão: {{cardNumber}}, Saldo: {{currency}}{{balance}}."
+      "cardExpiringSoon": "Seu cartão-presente terminando em {{lastFour}} expira em {{days}} dias. Saldo: {{currency}}{{balance}}. Use logo!",
+      "cardActivated": "Seu cartão-presente de {{currency}}{{amount}} está ativo. Cartão: {{cardNumber}}, Código: {{securityCode}}.",
+      "cardTopUp": "{{currency}}{{amount}} adicionados ao cartão-presente terminando em {{lastFour}}. Novo saldo: {{currency}}{{balance}}.",
+      "cardConsolidated": "{{count}} cartões-presentes unidos. Novo cartão: {{cardNumber}}, Saldo: {{currency}}{{balance}}."
     },
     "push": {
       "cardSold": {
@@ -154,7 +154,7 @@
       },
       "cardActivated": {
         "title": "Cartão Presente Ativado",
-        "body": "Seu cartão presente de {{currency}}{{amount}} está pronto para uso"
+        "body": "Seu cartão-presente de {{currency}}{{amount}} está pronto para uso"
       },
       "cardTopUp": {
         "title": "Cartão Presente Recarregado",

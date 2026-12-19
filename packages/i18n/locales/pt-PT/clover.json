@@ -6,7 +6,7 @@
       "pointsBalance": "Saldo de pontos: {{points}}",
       "pointsEarned": "Ganhou {{points}} pontos",
       "rewardAvailable": "Recompensa disponível: {{rewardName}}",
-      "redeemButton": "Resgatar recompensa",
+      "redeemButton": "Resgatar prémio",
       "cancelButton": "Cancelar"
     },
     "loyalty": {

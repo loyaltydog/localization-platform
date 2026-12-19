@@ -8,8 +8,8 @@
     "footer": "Iniziate a guadagnare punti ad ogni acquisto!"
   },
   "rewardEarned": {
-    "subject": "Vi siete guadagnati una ricompensa!",
-    "body": "Congratulazioni {{memberName}}! Hai sbloccato: {{rewardName}} Mostralo alla cassa per riscattare la ricompensa. La ricompensa scade: {{expiryDate}}"
+    "subject": "Vi siete guadagnati un premio!",
+    "body": "Congratulazioni {{memberName}}! Hai sbloccato: {{rewardName}} Mostralo alla cassa per riscattare il premio. Il premio scade: {{expiryDate}}"
   },
   "pointsEarned": {
     "subject": "Hai guadagnato {{points}} punti!",
@@ -22,8 +22,8 @@
     "cta": "Controllare i premi"
   },
   "rewardExpiring": {
-    "subject": "La vostra ricompensa scade presto",
-    "body": "Ciao {{memberName}}, La tua ricompensa '{{rewardName}}' scadrà il {{expiryDate}}. Non dimenticare di usarla prima che sia finita!",
+    "subject": "Il vostro premio scade presto",
+    "body": "Ciao {{memberName}}, Il tuo premio '{{rewardName}}' scadrà il {{expiryDate}}. Non dimenticare di usarlo prima che sia finito!",
     "greeting": "Ciao {{memberName}},",
     "cta": "Riscatta ora",
     "footer": "Visita {{merchantName}} per utilizzare il tuo premio prima che scada."
@@ -45,15 +45,15 @@
     "ignoreNote": "Se non l'avete richiesto, potete tranquillamente ignorare questa e-mail."
   },
   "rewardRedeemed": {
-    "subject": "Ricompensa riscattata: {{rewardName}}",
+    "subject": "Premio riscattato: {{rewardName}}",
     "greeting": "Ciao {{memberName}},",
-    "body": "Hai riscattato con successo la tua ricompensa!",
-    "rewardDetails": "Dettagli della ricompensa",
+    "body": "Hai riscattato con successo il tuo premio!",
+    "rewardDetails": "Dettagli del premio",
     "pointsUsed": "Punti utilizzati: {{points}}",
     "remainingBalance": "Saldo rimanente: punti {{balance}}",
     "instructions": "Mostrate questa e-mail alla cassa per richiedere il vostro premio.",
-    "expiryNote": "Questa ricompensa scade il {{expiryDate}}.",
-    "cta": "Visualizza la ricompensa",
+    "expiryNote": "Questo premio scade il {{expiryDate}}.",
+    "cta": "Visualizza il premio",
     "rewardName": "{{rewardName}}"
   },
   "tierUpgrade": {
