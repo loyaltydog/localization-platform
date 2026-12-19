@@ -34,6 +34,7 @@ describe('Locale quality checks', () => {
     expect(toBritish('Organize the color catalog')).toBe('Organise the colour catalogue');
     expect(toBritish('Enter your ZIP code')).toBe('Enter your Postcode');
     expect(toBritish('Enter your Zip Code')).toBe('Enter your Postcode');
+    expect(toBritish('Enter your ZIP CODE')).toBe('Enter your POSTCODE');
     expect(toBritish('Move this customer to the trash')).toBe('Move this customer to the bin');
     expect(toBritish('Start enrollment in the program')).toBe('Start enrolment in the programme');
     expect(toBritish('Already enrolled')).toBe('Already enrolled');
@@ -49,6 +50,8 @@ describe('Locale quality checks', () => {
   it('compares placeholder tokens, including single-brace and repeats', () => {
     expect(placeholderTokens('Hi {{name}} and {{name}}')).toEqual(['{{name}}', '{{name}}']);
     expect(placeholderTokens('Use ${Name} or {name}')).toEqual(['${Name}', '{name}']);
+    expect(placeholderTokens('{{{name}}}')).toEqual(['{{{name}}}']);
+    expect(placeholderTokens('{{name}}')).toEqual(['{{name}}']);
     expect(bracesBalanced('{{ provider }}')).toBe(true);
     expect(bracesBalanced('{{ provider }}}')).toBe(false);
     expect(bracesBalanced('{{{ programEmail }}')).toBe(false);
@@ -92,6 +95,29 @@ describe('Locale quality checks', () => {
       legal: [],
     });
     expect(flattenIssues(stale).join('\n')).toContain('stale exemption');
+  });
+
+  it('fails when a translation leaf is null, a number, or an array', () => {
+    const root = mkdtempSync(join(tmpdir(), 'locale-nonstr-'));
+    writeLocaleTree(root, {
+      'en-US/common': { hello: 'Hello {{name}} and ${Name}', count: 5 },
+      'es-MX/common': { hello: null, count: '5' },
+      'it/common': { hello: ['Hello {{name}} and ${Name}'], count: '5' },
+    });
+    const issues = collectIssues(root, {
+      identical: [],
+      keyName: [],
+      spelling: [],
+      regional: [],
+      glossary: [],
+      prices: [],
+      placeholders: [],
+      legal: [],
+    });
+    const flat = flattenIssues(issues).join('\n');
+    expect(flat).toContain('en-US/common.count: expected a string');
+    expect(flat).toContain('es-MX/common.hello: expected a string');
+    expect(flat).toContain('it/common.hello: expected a string');
   });
 
   it('reports no locale quality issues', () => {

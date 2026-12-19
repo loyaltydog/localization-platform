@@ -116,7 +116,8 @@ const SPELLING_PAIRS = [
 ];
 
 const PROTECTED = /(\{\{[\s\S]*?\}\}|\{[A-Za-z_][^}]*\}|<\/?[A-Za-z][^>]*>)/g;
-const DOUBLE_BRACE = /\{\{\s*([A-Za-z_][A-Za-z0-9_.]*)\s*(?:,[^}]*)?\}\}/g;
+const TRIPLE_BRACE = /\{\{\{\s*([A-Za-z_][A-Za-z0-9_.]*)\s*\}\}\}/g;
+const DOUBLE_BRACE = /(?<!\{)\{\{\s*([A-Za-z_][A-Za-z0-9_.]*)\s*(?:,[^}]*)?\}\}(?!\})/g;
 
 const PRODUCT_NAMES = [
   'LoyaltyDog', 'Loyalty Dog', 'Square', 'WooCommerce', 'Stripe', 'Shopify',
@@ -255,6 +256,8 @@ export function toBritish(text) {
     for (const [us, uk] of SPELLING_PAIRS) {
       out = out.replace(new RegExp(`\\b${us}\\b`, 'gi'), (m) => applyCase(m, uk));
     }
+    out = out.replace(/\bZIP CODES\b/g, 'POSTCODES');
+    out = out.replace(/\bZIP CODE\b/g, 'POSTCODE');
     out = out.replace(/\bZIP Codes\b/g, 'Postcodes');
     out = out.replace(/\bZIP Code\b/g, 'Postcode');
     out = out.replace(/\bZIP codes\b/g, 'Postcodes');
@@ -382,6 +385,15 @@ function flattenStrings(obj, prefix = '', out = []) {
   return out;
 }
 
+function nonStringLeaves(obj, prefix = '', out = []) {
+  for (const [key, value] of Object.entries(obj)) {
+    const full = prefix ? `${prefix}.${key}` : key;
+    if (value !== null && typeof value === 'object' && !Array.isArray(value)) nonStringLeaves(value, full, out);
+    else if (typeof value !== 'string') out.push({ full, value });
+  }
+  return out;
+}
+
 function loadJSON(path) {
   return JSON.parse(readFileSync(path, 'utf-8'));
 }
@@ -423,6 +435,7 @@ const PRINTF = /%[sd]/g;
 export function placeholderTokens(value) {
   const text = String(value);
   const tokens = [];
+  for (const match of text.matchAll(TRIPLE_BRACE)) tokens.push(`{{{${match[1]}}}}`);
   for (const match of text.matchAll(DOUBLE_BRACE)) tokens.push(`{{${match[1]}}}`);
   for (const match of text.matchAll(DOLLAR_BRACE)) tokens.push(`\${${match[1]}}`);
   for (const match of text.matchAll(SINGLE_BRACE)) tokens.push(`{${match[1]}}`);
@@ -532,6 +545,7 @@ function loadLocaleMaps(localesDir) {
         const strings = flattenStrings(json);
         const byKey = new Map(strings.map((e) => [e.full, e]));
         byKey._keys = getKeys(json);
+        byKey._nonStrings = nonStringLeaves(json);
         maps[locale][ns] = byKey;
       } catch (err) {
         parseErrors.push(`${locale}/${ns}.json: ${err.message}`);
@@ -583,6 +597,14 @@ export function collectIssues(localesDir = LOCALES_DIR, allowlist = null) {
 
   const { maps, parseErrors } = loadLocaleMaps(localesDir);
   issues.parse.push(...parseErrors);
+
+  for (const locale of LOCALES) {
+    for (const ns of NAMESPACES) {
+      for (const leaf of maps[locale][ns]._nonStrings || []) {
+        issues.keys.push(`${locale}/${ns}.${leaf.full}: expected a string, got ${JSON.stringify(leaf.value)}`);
+      }
+    }
+  }
 
   for (const ns of NAMESPACES) {
     const sourceKeys = new Set(maps['en-US'][ns]._keys || maps['en-US'][ns].keys());
@@ -640,10 +662,9 @@ export function collectIssues(localesDir = LOCALES_DIR, allowlist = null) {
         const target = maps[locale][ns].get(key);
         if (!target) continue;
         const id = `${locale}:${ns}.${key}`;
-        if (allowed(allow.keyName, id, target.value, used) || allowed(allow.legal, id, target.value, used)) continue;
-        if (locale === 'en-GB' && isKeyNamePlaceholder(target.leaf, target.value, sourceEntry.value)) {
-          issues.keyName.push(`${id}: ${JSON.stringify(target.value)}`);
-        } else if (looksLikeRawKey(target.value, target.leaf, sourceEntry.value)) {
+        const raw = (locale === 'en-GB' && isKeyNamePlaceholder(target.leaf, target.value, sourceEntry.value))
+          || looksLikeRawKey(target.value, target.leaf, sourceEntry.value);
+        if (raw && !allowed(allow.keyName, id, target.value, used) && !allowed(allow.legal, id, target.value, used)) {
           issues.keyName.push(`${id}: ${JSON.stringify(target.value)}`);
         }
       }
@@ -653,9 +674,10 @@ export function collectIssues(localesDir = LOCALES_DIR, allowlist = null) {
   for (const ns of NAMESPACES) {
     for (const [key, entry] of maps['en-GB'][ns]) {
       const id = `en-GB:${ns}.${key}`;
-      if (allowed(allow.spelling, id, entry.value, used) || allowed(allow.legal, id, entry.value, used)) continue;
       const hits = usSpellingsIn(entry.value);
-      if (hits.length) issues.spelling.push(`${id}: ${hits.join(', ')} in ${JSON.stringify(entry.value)}`);
+      if (hits.length && !allowed(allow.spelling, id, entry.value, used) && !allowed(allow.legal, id, entry.value, used)) {
+        issues.spelling.push(`${id}: ${hits.join(', ')} in ${JSON.stringify(entry.value)}`);
+      }
     }
   }
 
@@ -663,9 +685,10 @@ export function collectIssues(localesDir = LOCALES_DIR, allowlist = null) {
     for (const ns of NAMESPACES) {
       for (const [key, entry] of maps[locale][ns]) {
         const id = `${locale}:${ns}.${key}`;
-        if (allowed(allow.regional, id, entry.value, used) || allowed(allow.legal, id, entry.value, used)) continue;
         const found = words.filter((w) => hasRegionalWord(entry.value, w));
-        if (found.length) issues.regional.push(`${id}: ${found.join(', ')} in ${JSON.stringify(entry.value)}`);
+        if (found.length && !allowed(allow.regional, id, entry.value, used) && !allowed(allow.legal, id, entry.value, used)) {
+          issues.regional.push(`${id}: ${found.join(', ')} in ${JSON.stringify(entry.value)}`);
+        }
       }
     }
   }
@@ -678,27 +701,30 @@ export function collectIssues(localesDir = LOCALES_DIR, allowlist = null) {
         const target = maps[locale][ns].get(key);
         if (!target) continue;
         const id = `${locale}:${ns}.${key}`;
-        if (allowed(allow.glossary, id, target.value, used) || allowed(allow.legal, id, target.value, used)) continue;
         const src = sourceEntry.value;
         const val = target.value;
         const canonical = /^(nav\.(rewards|members|programs|vouchers|aiAdvisor)|loyalty\.(points|reward|member)|labels\.(points|reward))$/.test(key)
           || key.endsWith('.aiAdvisor')
           || /(^|\.)aiAdvisor$/.test(key);
+        const glossaryHits = [];
         if (!canonical) {
-          if (locale !== 'en-GB' && /\bAdvisor\b/.test(src) && /\bAdvisor\b/.test(val) && !allowed(allow.glossary, id, val, used)) {
-            issues.glossary.push(`${id}: Advisor left in English in ${JSON.stringify(val)}`);
+          if (locale !== 'en-GB' && /\bAdvisor\b/.test(src) && /\bAdvisor\b/.test(val)) {
+            glossaryHits.push(`${id}: Advisor left in English in ${JSON.stringify(val)}`);
           }
-          continue;
+        } else {
+          for (const rule of rules.required || []) {
+            if (rule.source.test(src) && !rule.expect.test(val)) {
+              glossaryHits.push(`${id}: expected glossary term for ${rule.source} in ${JSON.stringify(val)}`);
+            }
+          }
+          for (const rule of rules.forbiddenWhen || []) {
+            if (rule.source.test(src) && rule.forbid.test(val)) {
+              glossaryHits.push(`${id}: forbidden glossary variant ${rule.forbid} in ${JSON.stringify(val)}`);
+            }
+          }
         }
-        for (const rule of rules.required || []) {
-          if (rule.source.test(src) && !rule.expect.test(val)) {
-            issues.glossary.push(`${id}: expected glossary term for ${rule.source} in ${JSON.stringify(val)}`);
-          }
-        }
-        for (const rule of rules.forbiddenWhen || []) {
-          if (rule.source.test(src) && rule.forbid.test(val)) {
-            issues.glossary.push(`${id}: forbidden glossary variant ${rule.forbid} in ${JSON.stringify(val)}`);
-          }
+        if (glossaryHits.length && !allowed(allow.glossary, id, val, used) && !allowed(allow.legal, id, val, used)) {
+          issues.glossary.push(...glossaryHits);
         }
       }
     }
@@ -708,9 +734,10 @@ export function collectIssues(localesDir = LOCALES_DIR, allowlist = null) {
     for (const ns of NAMESPACES) {
       for (const [key, entry] of maps[locale][ns]) {
         const id = `${locale}:${ns}.${key}`;
-        if (allowed(allow.prices, id, entry.value, used) || allowed(allow.legal, id, entry.value, used)) continue;
         const found = priceIssues(locale, entry.value);
-        if (found.length) issues.prices.push(`${id}: ${found.join(', ')} in ${JSON.stringify(entry.value)}`);
+        if (found.length && !allowed(allow.prices, id, entry.value, used) && !allowed(allow.legal, id, entry.value, used)) {
+          issues.prices.push(`${id}: ${found.join(', ')} in ${JSON.stringify(entry.value)}`);
+        }
       }
     }
   }
