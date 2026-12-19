@@ -484,10 +484,6 @@ export function isExemptIdentical(value) {
   if (/^\d[\d\sX]+$/.test(raw)) return true;
   if (/lee@loyalty\.dog/.test(raw) && /Lee Bernstein/.test(raw)) return true;
   if (/^LoyaltyDog Inc\.?$/.test(raw)) return true;
-  const remainder = stripProtected(raw).toLowerCase();
-  if (['total', 'error', 'plan', 'code', 'points', 'description', 'contact', 'type', 'date', 'notes', 'actions', 'page', 'format', 'message', 'info', 'source', 'general', 'data', 'images', 'status', 'digital', 'simple', 'standard', 'natural', 'decimal', 'admin', 'loyalty'].includes(remainder)) {
-    return true;
-  }
   return false;
 }
 

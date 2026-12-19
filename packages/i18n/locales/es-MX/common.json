@@ -641,7 +641,7 @@
     "passTypeId": "ID de tipo de pase",
     "passStyle": "Estilo de pase",
     "boardingPass": "Pase de embarque",
-    "coupon": "Vale",
+    "coupon": "Cupón",
     "eventTicket": "Boleto de evento",
     "storeCard": "Tarjeta de tienda",
     "disablePush": "Desactivar auto-push",
@@ -998,7 +998,7 @@
             "typeOneTimeFee": "Cuota única",
             "typeSubscriptionFee": "Cuota de suscripción",
             "priceLabel": "Precio",
-            "priceHelper": "El precio mínimo es $0,50 USD",
+            "priceHelper": "El precio mínimo es $0.50 USD",
             "trialDaysLabel": "Días de prueba",
             "testingModeLabel": "Modo de prueba",
             "testingModeHelper": "Activar el modo de prueba para este plan",
@@ -1016,7 +1016,7 @@
     "auth": {
       "forgotPassword": {
         "title": "¿Olvidaste tu contraseña?",
-        "description": "No se preocupe. Escribe tu correo y te enviaremos instrucciones para restablecer la contraseña.",
+        "description": "No te preocupes. Escribe tu correo y te enviaremos instrucciones para restablecer la contraseña.",
         "emailLabel": "Dirección de correo electrónico",
         "submitButton": "Restablecer contraseña",
         "submittingButton": "Por favor espera...",
@@ -1281,9 +1281,9 @@
         "importTitle": "Importar certificado",
         "new": {
           "assistedUpload": {
-            "step1": "Inicia sesión con su Apple ID y vaya a",
+            "step1": "Inicia sesión con tu Apple ID y ve a",
             "step1Link": "Certificados, identificadores y perfiles",
-            "step2": "Registre un nuevo ID de tipo de pase si aún no tienes uno",
+            "step2": "Registra un nuevo ID de tipo de pase si aún no tienes uno",
             "step3": "Descarga tu",
             "step3Link": "Solicitud de firma de certificado (CSR)",
             "step4": "Localiza el ID de tipo de pase en la lista de identificadores, ábrelo y haz clic en Crear certificado",
@@ -1402,7 +1402,7 @@
     },
     "passStyles": {
       "boardingPass": "Pase de abordaje",
-      "coupon": "Vale",
+      "coupon": "Cupón",
       "eventTicket": "Boleto de evento",
       "storeCard": "Tarjeta de tienda",
       "generic": "Genérico"
@@ -1820,7 +1820,7 @@
       "providerChanged": "Proveedor de IA cambiado a {{activeProvider}}. Los cambios están activos."
     },
     "title": "Configuración de IA",
-    "description": "Configure el modelo de IA utilizado por Scout (Asesor de IA). Todos los modelos se basan en OpenRouter. Los cambios tienen efecto inmediato sin necesidad de reimplementación.",
+    "description": "Configura el modelo de IA utilizado por Scout (Asesor de IA). Todos los modelos se basan en OpenRouter. Los cambios tienen efecto inmediato sin necesidad de volver a desplegar.",
     "form": {
       "activeModel": "Modelo activo"
     },

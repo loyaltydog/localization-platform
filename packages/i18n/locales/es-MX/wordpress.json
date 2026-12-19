@@ -309,7 +309,7 @@
       "menu": {
         "manage": "Administrar",
         "strongLoyaltydogStrongIsAlmostReady": "<strong>LoyaltyDog</strong> casi está listo. Para comenzar, {{value}}establece tus claves de cuenta de LoyaltyDog{{value2}}.",
-        "strongLoyaltydogStrongRequiresCouponsTo": "<strong>LoyaltyDog</strong> requiere que los vales estén {{value}}habilitados{{value2}} para funcionar correctamente y permitir que los clientes canjeen ofertas durante el checkout.",
+        "strongLoyaltydogStrongRequiresCouponsTo": "<strong>LoyaltyDog</strong> requiere que los cupones estén {{value}}habilitados{{value2}} para funcionar correctamente y permitir que los clientes canjeen ofertas durante el checkout.",
         "sendPushNotifications": "Enviar Notificaciones Push",
         "message": "Mensaje",
         "pushNotificationsAreCompliantWithEu": "Las notificaciones push cumplen con GDPR de la UE.",
