@@ -1020,7 +1020,7 @@
         "emailLabel": "Endereço de e-mail",
         "submitButton": "Repor palavra-passe",
         "submittingButton": "Aguarde...",
-        "successMessage": "Foi enviado para o seu e-mail uma mensagem com a ligação para redefinir a palavra-passe.",
+        "successMessage": "Foi enviada para o seu e-mail uma mensagem com a ligação para redefinir a palavra-passe.",
         "alreadyHaveAccount": "Já tem uma conta?",
         "signInLink": "Iniciar sessão",
         "pageTitle": "Palavra-passe Esquecida"
@@ -1284,7 +1284,7 @@
             "step1": "Inicie sessão com o seu Apple ID e vá para",
             "step1Link": "Certificados, identificadores e perfis",
             "step2": "Registe um novo ID de tipo de passe se ainda não tiver um",
-            "step3": "Descarregue a sua",
+            "step3": "Descarregue o seu",
             "step3Link": "Pedido de assinatura de certificado (CSR)",
             "step4": "Localize o ID de tipo de passe na lista de identificadores, abra-o e prima Criar certificado",
             "step5": "Carregue o seu pedido de assinatura de certificado no portal de programadores da Apple e prima Continuar",
@@ -1682,7 +1682,7 @@
       "statusBanner": {
         "configuring": "Aguarde! Estamos a preparar tudo para si...",
         "uninstalledTitle": "Desinstalou a aplicação Loyalty Dog.",
-        "uninstalledDescription": "Parece que desinstalou a aplicação Loyalty Dog. Somos tristes em vê-lo partir! Se foi um erro ou se deseja continuar a desfrutar das nossas prémios de fidelização e ofertas especiais, pode reinstalar facilmente a aplicação com apenas um clique.",
+        "uninstalledDescription": "Parece que desinstalou a aplicação Loyalty Dog. Somos tristes em vê-lo partir! Se foi um erro ou se deseja continuar a desfrutar dos nossos prémios de fidelização e ofertas especiais, pode reinstalar facilmente a aplicação com apenas um clique.",
         "reinstallButton": "Reinstalar Loyalty Dog"
       },
       "settingsForm": {

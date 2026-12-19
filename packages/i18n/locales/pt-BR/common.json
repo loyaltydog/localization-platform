@@ -27,7 +27,7 @@
     "noProgram": "Nenhum Programa Selecionado",
     "customers": "Clientes",
     "offers": "Ofertas",
-    "vouchers": "Vouchers",
+    "vouchers": "Vales",
     "reports": "Relatórios",
     "aiAdvisor": "Consultor de IA",
     "support": "Suporte",
@@ -801,7 +801,7 @@
         "restore": {
           "passTypeIds": "IDs de tipo de passe",
           "passes": "Passes",
-          "vouchers": "Cartão-presentes",
+          "vouchers": "Vales",
           "programs": "Programas",
           "orders": "Pedidos",
           "eposnow": "Eposnow",
@@ -1610,7 +1610,7 @@
       }
     },
     "vouchers": {
-      "title": "Cartão-presentes",
+      "title": "Vales",
       "noVouchers": "Nenhum vale encontrado",
       "tableHeaderName": "Nome",
       "tableHeaderStatus": "Status",
