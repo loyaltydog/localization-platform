@@ -3,7 +3,7 @@
     "title": "Punti guadagnati!"
   },
   "rewardUnlocked": {
-    "title": "Ricompensa sbloccata!",
+    "title": "Premio sbloccata!",
     "body": "Hai sbloccato {{rewardName}}! Mostra questo documento alla cassa per riscattarlo."
   },
   "rewardExpiring": {
@@ -22,9 +22,9 @@
   "sms": {
     "welcome": "Benvenuti a {{merchantName}}! Sei entrato a far parte del nostro programma fedeltà. Inizia a guadagnare punti oggi stesso!",
     "pointsEarned": "Hai guadagnato {{points}} presso {{merchantName}}! Bilancio: {{balance}} punti",
-    "rewardReady": "{{memberName}}, la tua ricompensa è pronta! {{rewardName}} - mostralo alla cassa",
+    "rewardReady": "{{memberName}}, la tua premio è pronta! {{rewardName}} - mostralo alla cassa",
     "rewardExpiring": "Non dimenticare! Il tuo {{rewardName}} scade il {{expiryDate}}. Visita presto {{merchantName}}!",
-    "birthdayReward": "Buon compleanno {{memberName}}! {{merchantName}} ha un regalo per te. Controlla le tue ricompense!",
+    "birthdayReward": "Buon compleanno {{memberName}}! {{merchantName}} ha un regalo per te. Controlla le tue premi!",
     "tierUpgrade": "Congratulazioni {{memberName}}! Sei diventato {{tierName}} presso {{merchantName}}. Goditi i tuoi nuovi vantaggi!",
     "pointsExpiring": "punti {{points}} con scadenza {{expiryDate}} presso {{merchantName}}. Usali prima che finiscano!",
     "inactivityReminder": "Ci manchi {{memberName}}! Hai {{points}} presso {{merchantName}}. Vieni a trovarci!",
@@ -41,7 +41,7 @@
       "body": "Hai guadagnato {{points}} punti. Equilibrio: {{balance}}"
     },
     "rewardReady": {
-      "title": "Ricompensa pronta!",
+      "title": "Premio pronta!",
       "body": "{{rewardName}} è pronto per essere riscattato"
     },
     "rewardExpiring": {
@@ -65,7 +65,7 @@
       "body": "Hai punti {{points}}. Vieni a trovarci!"
     },
     "newReward": {
-      "title": "Nuova ricompensa disponibile!",
+      "title": "Nuova premio disponibile!",
       "body": "Controlla {{rewardName}} - punti {{pointsCost}}"
     },
     "promoAlert": {
@@ -86,8 +86,8 @@
     "pointsEarned": "+{{points}} punti guadagnati",
     "rewardRedeemed": "{{rewardName}} riscattato con successo",
     "tierUpgrade": "Hai raggiunto lo status di {{tierName}}!",
-    "newRewardUnlocked": "Nuova ricompensa sbloccata: {{rewardName}}",
-    "goalProgress": "{{progress}}% alla prossima ricompensa"
+    "newRewardUnlocked": "Nuova premio sbloccata: {{rewardName}}",
+    "goalProgress": "{{progress}}% alla prossima premio"
   },
   "savedSuccessfully": "Salvato con successo",
   "customerDeleted": "Salvato con successo",
@@ -107,7 +107,7 @@
   "abort": "Interruzione",
   "askAboutLoyalty": "Chiedete del vostro programma di fidelizzazione...",
   "retry": "Riprova",
-  "welcomeAdvisor": "Benvenuti nel vostro Loyalty Dog AI Business Advisor!",
+  "welcomeAdvisor": "Benvenuti nel vostro Consulente aziendale IA Loyalty Dog!",
   "analyzedData": "Ho analizzato i dati delle vostre transazioni e sono pronto ad aiutarvi a ottimizzare il vostro programma fedeltà.",
   "performanceAnalysis": "Analisi delle prestazioni: come si sta svolgendo il vostro programma di fidelizzazione",
   "campaignRecommendations": "Raccomandazioni per le campagne - Vendite per i compleanni, schede perforate, promozioni per le festività",

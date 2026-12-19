@@ -11,7 +11,7 @@
     "trial": "Avvia prova"
   },
   "pricing": {
-    "amount": "$29",
+    "amount": "$29 USD",
     "period": "/mese",
     "disclaimer": "Prova gratuita di 30 giorni. Carta richiesta. Cancellate in qualsiasi momento tramite Stripe.",
     "channel_note": "Partner di canale — fatturazione da loro. Consultate il marketplace dell'app del partner per i prezzi."
@@ -24,7 +24,7 @@
       },
       "charge": {
         "q": "Quando mi viene addebitato?",
-        "a": "La vostra carta è autorizzata oggi (nessun addebito), e il primo addebito di $29 avviene 30 giorni dopo l'iscrizione a meno che non cancelliate prima."
+        "a": "La vostra carta è autorizzata oggi (nessun addebito), e il primo addebito di $29 USD avviene 30 giorni dopo l'iscrizione a meno che non cancelliate prima."
       }
     }
   },

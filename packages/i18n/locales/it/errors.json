@@ -113,12 +113,12 @@
     "tierDowngraded": "Il suo livello è stato declassato. Continui ad accumulare punti per mantenere il suo status."
   },
   "reward": {
-    "notFound": "Ricompensa non trovata.",
-    "notAvailable": "Questa ricompensa non è attualmente disponibile.",
-    "expired": "Questa ricompensa è scaduta.",
-    "alreadyRedeemed": "Questa ricompensa è già stata riscattata.",
+    "notFound": "Premio non trovata.",
+    "notAvailable": "Questa premio non è attualmente disponibile.",
+    "expired": "Questa premio è scaduta.",
+    "alreadyRedeemed": "Questa premio è già stata riscattata.",
     "limitReached": "Avete raggiunto il limite di riscatto per questo premio.",
-    "tierRequired": "Questa ricompensa richiede un livello di appartenenza superiore.",
+    "tierRequired": "Questa premio richiede un livello di appartenenza superiore.",
     "minimumPointsNotMet": "Il requisito minimo di punti non è soddisfatto."
   },
   "merchant": {

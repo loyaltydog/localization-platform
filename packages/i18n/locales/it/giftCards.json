@@ -218,7 +218,7 @@
     "successCashier": "È stata creata una nuova carta regalo con il saldo combinato",
     "newConsolidation": "Nuovo Consolidamento",
     "errorMin2Cards": "Seleziona almeno 2 carte",
-    "errorMaxValueFixed": "Il valore totale non può superare €10.000",
+    "errorMaxValueFixed": "Il valore totale non può superare $10.000 USD",
     "consolidated": "Consolidate {{count}} carte ({{amount}})",
     "consolidationFailed": "Consolidamento non riuscito"
   },

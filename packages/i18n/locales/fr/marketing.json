@@ -11,7 +11,7 @@
     "trial": "Lancer l'essai"
   },
   "pricing": {
-    "amount": "$29",
+    "amount": "$29 USD",
     "period": "/mois",
     "disclaimer": "Essai gratuit de 30 jours. Carte requise. Annulez à tout moment via Stripe.",
     "channel_note": "Partenaires de canal — facturation de leur côté. Consultez la place de marché de l'application du partenaire pour la tarification."
@@ -24,7 +24,7 @@
       },
       "charge": {
         "q": "Quand serai-je débité ?",
-        "a": "Votre carte est autorisée aujourd'hui (sans débit), et le premier débit de $29 intervient 30 jours après l'inscription, sauf si vous annulez avant."
+        "a": "Votre carte est autorisée aujourd'hui (sans débit), et le premier débit de $29 USD intervient 30 jours après l'inscription, sauf si vous annulez avant."
       }
     }
   },
