@@ -1958,7 +1958,7 @@
     },
     "notEnabled": {
       "title": "Public API non activée",
-      "body": "Accès à l'API publique en production est un produit payant distinct. Un plan LoyaltyDog ou POS standard ne l'inclut pas. Abonnez-vous pour recevoir des identifiants publics. Votre programme de fidélité et l'intégration de votre plateforme compatible continuent de fonctionner dans tous les cas.",
+      "body": "L'accès à l'API publique en production est un produit payant distinct. Un plan LoyaltyDog ou POS standard ne l'inclut pas. Abonnez-vous pour recevoir des identifiants publics. Votre programme de fidélité et l'intégration de votre plateforme compatible continuent de fonctionner dans tous les cas.",
       "docs": "Voir la documentation de l'API"
     },
     "legacyKeys": {
@@ -2020,7 +2020,7 @@
       },
       "heading": "Votre activité",
       "notEntitled": {
-        "description": "Vous n'êtes pas abonné à Accès à l'API publique. L'activité ci-dessous reflète votre utilisation de la plateforme, du POS et du tableau de bord."
+        "description": "Vous n'êtes pas abonné à l'accès à l'API publique. L'activité ci-dessous reflète votre utilisation de la plateforme, du POS et du tableau de bord."
       },
       "entitled": {
         "description": "Votre utilisation de Public API est affichée séparément de votre autre activité de plateforme ci-dessous."
@@ -3178,7 +3178,7 @@
         "points": "Points"
       },
       "values": {
-        "points": "{{count}} Points"
+        "points": "{{count}} points"
       }
     },
     "delete": {

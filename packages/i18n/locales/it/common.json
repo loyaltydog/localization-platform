@@ -119,7 +119,7 @@
     "title": "Premi",
     "create": "Creare un premio",
     "edit": "Modifica Premio",
-    "delete": "Cancellare la premio",
+    "delete": "Cancellare il premio",
     "pointsRequired": "Punti richiesti",
     "description": "Descrizione",
     "available": "Disponibile",
@@ -686,7 +686,7 @@
     "yesDeleteIt": "Sì, eliminalo",
     "hangTight": "Stai tranquillo! Stiamo preparando tutto per te...",
     "betaBannerTitle": "Test beta del Consulente aziendale IA",
-    "betaBannerText": "Stai utilizzando la versione di test beta dell'Consulente aziendale IA. Solo le funzionalità dell'Consulente IA sono disponibili in questo ambiente. Il tuo feedback è prezioso per aiutarci a migliorare questa funzione prima del rilascio completo.",
+    "betaBannerText": "Stai utilizzando la versione di test beta del Consulente aziendale IA. Solo le funzionalità del Consulente IA sono disponibili in questo ambiente. Il tuo feedback è prezioso per aiutarci a migliorare questa funzione prima del rilascio completo.",
     "welcomeAI": "👋 Benvenuto nel tuo Consulente aziendale IA Loyalty Dog!",
     "aiReadyToHelp": "Ho analizzato i tuoi dati transazionali e sono pronto ad aiutarti a ottimizzare il tuo programma fedeltà. Ecco cosa posso aiutarti:",
     "performanceAnalysis": "Analisi prestazioni - Come sta funzionando il tuo programma fedeltà",
@@ -1968,7 +1968,7 @@
     },
     "notEnabled": {
       "title": "Public API non abilitata",
-      "body": "Accesso all'API pubblica in produzione è un prodotto a pagamento separato. Un piano standard LoyaltyDog o POS non lo include. Abbonati per ricevere le credenziali pubbliche. Il tuo programma fedeltà e l'integrazione con la piattaforma supportata continuano a funzionare in ogni caso.",
+      "body": "L'accesso all'API pubblica in produzione è un prodotto a pagamento separato. Un piano standard LoyaltyDog o POS non lo include. Abbonati per ricevere le credenziali pubbliche. Il tuo programma fedeltà e l'integrazione con la piattaforma supportata continuano a funzionare in ogni caso.",
       "docs": "Visualizza la documentazione API"
     },
     "legacyKeys": {
@@ -2030,7 +2030,7 @@
       },
       "heading": "La tua attività",
       "notEntitled": {
-        "description": "Non sei iscritto a Accesso all'API pubblica. L'attività sottostante riflette l'utilizzo della tua piattaforma, POS e dashboard."
+        "description": "Non sei iscritto all'accesso all'API pubblica. L'attività sottostante riflette l'utilizzo della tua piattaforma, POS e dashboard."
       },
       "entitled": {
         "description": "L'utilizzo di Public API è mostrato separatamente dalla tua altra attività di piattaforma di seguito."
@@ -3500,7 +3500,7 @@
         "failedReason": "Motivo del Fallimento",
         "noRecords": "Nessun record qualificato.",
         "totalRecords": "Record totali",
-        "yes": "Sì",
+        "yes": "Vero",
         "no": "Falso"
       },
       "loading": "Caricamento..."
