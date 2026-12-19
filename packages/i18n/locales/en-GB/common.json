@@ -1227,7 +1227,7 @@
             "typeOneTimeFee": "One-Time Fee",
             "typeSubscriptionFee": "Subscription Fee",
             "priceLabel": "Price",
-            "priceHelper": "Minimum price is $0.50",
+            "priceHelper": "Minimum price is $0.50 USD",
             "trialDaysLabel": "Trial Days",
             "testingModeLabel": "Testing Mode",
             "testingModeHelper": "Enable testing mode for this plan",

@@ -607,7 +607,7 @@
     "passwordProtection": "Proteção por Palavra-passe",
     "passwordProtectionHelper": "Permitir apenas a transferência de um passe utilizando uma palavra-passe",
     "sharingRestriction": "Restrição de Partilha",
-    "sharingRestrictionHelper": "Permitir apenas um dispositivo a descarregar e receber atualizações para um passe.",
+    "sharingRestrictionHelper": "Permitir que apenas um dispositivo descarregue e receba atualizações de um passe.\n          <br />\n          <strong>Nota:</strong> Isto não impede completamente a partilha de passes e pode limitar uma utilização legítima. Confirme os passes durante o resgate.",
     "returningUser": "Utilizador Recorrente",
     "returningUserHelper": "Defina o que deve acontecer se um utilizador retornar ao URL de distribuição após descarregar um passe",
     "allowUserToDecide": "Permitir ao utilizador decidir",
@@ -3768,7 +3768,7 @@
       "passTemplates": "Modelos de Pass",
       "passes": "Passes",
       "passTypeIds": "IDs de Tipo de Pass",
-      "passTypeIdsHelper": "Para uso em produção, é altamente recomendado usar seu próprio ID de Tipo de Pass. Você precisa de uma Conta de Desenvolvedor iOS."
+      "passTypeIdsHelper": "Para utilização em produção, recomenda-se vivamente que utilize o seu próprio ID de tipo de passe. Precisa de uma conta de programador iOS."
     }
   },
   "integrations": {

@@ -161,7 +161,7 @@
     "alternative_access": "Si le bouton ci-dessus ne fonctionne pas, vous pouvez également copier et coller cette URL dans votre navigateur :",
     "expiration_notice": "<strong>Important:</strong> Ce lien de réinitialisation de mot de passe expirera dans {{ expires_in_hours }} heures. Après cela, veuillez contacter le support pour en demander un nouveau.",
     "dashboard_access": "Une fois votre mot de passe défini, vous pouvez vous connecter à votre tableau de bord ici :",
-    "next_steps_heading": "<strong>Qu'est-ce qu'on fait maintenant ?",
+    "next_steps_heading": "<strong>Qu'est-ce qu'on fait maintenant ?</strong>",
     "help_heading": "<strong>Vous avez besoin d'aide?</strong>",
     "help_contact": "Contactez-nous à l'adresse <a href=\"mailto:support@loyalty.dog\">support@loyalty.dog</a> ou visitez <a href=\"https://loyalty.dog/contact\">loyalty.dog/contact</a>.",
     "website": "www.loyalty.dog",
