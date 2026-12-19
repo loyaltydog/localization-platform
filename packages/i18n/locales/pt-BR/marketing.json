@@ -11,7 +11,7 @@
     "trial": "Iniciar avaliação"
   },
   "pricing": {
-    "amount": "$29",
+    "amount": "$29 USD",
     "period": "/mês",
     "disclaimer": "Avaliação gratuita de 30 dias. Cartão obrigatório. Cancele a qualquer momento via Stripe.",
     "channel_note": "Parceiros de canal — cobrança do seu lado. Veja a loja de aplicativos do parceiro para precificação."
@@ -24,7 +24,7 @@
       },
       "charge": {
         "q": "Quando serei cobrado?",
-        "a": "Seu cartão é autorizado hoje (sem cobrança), e a primeira cobrança de $29 ocorre 30 dias após a inscrição, a menos que você cancele antes."
+        "a": "Seu cartão é autorizado hoje (sem cobrança), e a primeira cobrança de $29 USD ocorre 30 dias após a inscrição, a menos que você cancele antes."
       }
     }
   },

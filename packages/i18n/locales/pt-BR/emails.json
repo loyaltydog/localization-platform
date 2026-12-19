@@ -352,9 +352,9 @@
     "gdpr_link": "Consulte <a href=\"https://help.shopify.com/en/manual/your-account/privacy/GDPR/processing-gdpr-data-requests\">Requisitos do GDPR</a> para saber mais."
   },
   "giftCardPurchased": {
-    "subject": "Seu cartão presente está pronto — {{currency}}{{amount}}",
+    "subject": "Seu cartão-presente está pronto — {{currency}}{{amount}}",
     "greeting": "Olá {{recipientName}},",
-    "body": "{{senderName}} enviou um cartão presente de {{currency}}{{amount}} para você.",
+    "body": "{{senderName}} enviou um cartão-presente de {{currency}}{{amount}} para você.",
     "cardNumber": "Número do cartão: {{cardNumber}}",
     "securityCode": "Código de segurança: {{securityCode}}",
     "balance": "Saldo: {{currency}}{{amount}}",
@@ -364,17 +364,17 @@
     "footer": "Use este cartão em qualquer loja participante da {{merchantName}}."
   },
   "giftCardExpiringSoon": {
-    "subject": "Seu cartão presente expira em breve",
+    "subject": "Seu cartão-presente expira em breve",
     "greeting": "Olá {{recipientName}},",
-    "body": "Seu cartão presente terminando em {{lastFour}} expirará em {{expiryDate}}.",
+    "body": "Seu cartão-presente terminando em {{lastFour}} expirará em {{expiryDate}}.",
     "balance": "Saldo restante: {{currency}}{{balance}}",
     "cta": "Usar Agora",
     "footer": "Não deixe seu saldo expirar — use-o antes de {{expiryDate}}."
   },
   "giftCardSoldReceipt": {
-    "subject": "Venda de cartão presente — {{currency}}{{amount}}",
+    "subject": "Venda de cartão-presente — {{currency}}{{amount}}",
     "greeting": "Olá {{cashierName}},",
-    "body": "Um cartão presente foi criado com sucesso.",
+    "body": "Um cartão-presente foi criado com sucesso.",
     "cardNumber": "Número do cartão: {{cardNumber}}",
     "amount": "Valor: {{currency}}{{amount}}",
     "cardType": "Tipo: {{cardType}}",
@@ -385,7 +385,7 @@
   "giftCardReloadReceipt": {
     "subject": "Cartão presente recarregado — {{currency}}{{amount}} adicionados",
     "greeting": "Olá {{recipientName}},",
-    "body": "{{currency}}{{amount}} foram adicionados ao seu cartão presente terminando em {{lastFour}}.",
+    "body": "{{currency}}{{amount}} foram adicionados ao seu cartão-presente terminando em {{lastFour}}.",
     "newBalance": "Novo saldo: {{currency}}{{balance}}",
     "cta": "Verificar Saldo",
     "footer": "Obrigado por usar {{merchantName}}."
@@ -523,7 +523,7 @@
     },
     "otp": {
       "subject": "{{code}} é o seu código de verificação",
-      "giftCardSms": "Seu código de verificação do cartão presente é: {{code}}. Ele expira em 5 minutos.",
+      "giftCardSms": "Seu código de verificação do cartão-presente é: {{code}}. Ele expira em 5 minutos.",
       "sent": "Código de verificação enviado",
       "invalidTarget": "Formato de e-mail ou número de celular inválido",
       "rateHour": "Muitas solicitações. Aguarde antes de pedir outro código.",
@@ -548,8 +548,8 @@
   },
   "giftCard": {
     "received": {
-      "subject": "🎁 Você recebeu um cartão presente de {{value}} de {{programName}}!",
-      "sms": "🎁 Você recebeu um cartão presente de {{value}} de {{programName}}!"
+      "subject": "🎁 Você recebeu um cartão-presente de {{value}} de {{programName}}!",
+      "sms": "🎁 Você recebeu um cartão-presente de {{value}} de {{programName}}!"
     }
   },
   "voucher": {

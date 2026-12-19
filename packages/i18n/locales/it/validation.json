@@ -24,7 +24,7 @@
     "password": "Password",
     "confirmPassword": "Conferma la password",
     "points": "Punti",
-    "rewardName": "Nome della ricompensa",
+    "rewardName": "Nome del premio",
     "description": "Descrizione",
     "message": "Messaggio"
   },
@@ -137,7 +137,7 @@
     "offer_id_required": "È richiesto l'ID dell'offerta",
     "offer_not_found": "Offerta non trovata",
     "offer_not_active": "L'offerta non è attiva",
-    "missing_offer_or_reward": "Manca l'ID offerta o l'ID ricompensa richiesti"
+    "missing_offer_or_reward": "Manca l'ID offerta o l'ID premio richiesti"
   },
   "webhook": {
     "missing_signature": "Intestazione x-loyaltydog-signature mancante",
