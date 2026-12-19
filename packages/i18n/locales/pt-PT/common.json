@@ -96,7 +96,7 @@
   "onboarding": {
     "step1_title": "Configurar pontos",
     "step1_description": "Definir como os clientes ganham pontos",
-    "step2_title": "Criar a primeira recompensa",
+    "step2_title": "Criar o primeiro prémio",
     "step2_description": "Conceba o seu primeiro prémio de fidelidade",
     "step3_title": "Personalizar o passe",
     "step3_description": "Marque o seu passe de fidelização digital",
@@ -107,9 +107,9 @@
   },
   "rewards": {
     "title": "Prémios",
-    "create": "Criar recompensa",
+    "create": "Criar prémio",
     "edit": "Editar Recompensa",
-    "delete": "Eliminar a recompensa",
+    "delete": "Eliminar o prémio",
     "pointsRequired": "Pontos necessários",
     "description": "Descrição",
     "available": "Disponível",
@@ -727,13 +727,13 @@
   "app": {
     "admin": {
       "backups": {
-        "requestQueued": "Request Queued",
-        "searchPlaceholder": "Search Placeholder",
+        "requestQueued": "O seu pedido foi adicionado à fila e será processado em breve.",
+        "searchPlaceholder": "Pesquisar cópia de segurança...",
         "totalBackups": "Cópias de segurança totais: {{total}}",
         "recentRestores": "Restaurações recentes",
-        "noname": "Noname",
-        "deleted": "Deleted",
-        "createTitle": "Create Title",
+        "noname": "(sem nome)",
+        "deleted": "(eliminado)",
+        "createTitle": "Criar tarefa de cópia de segurança",
         "updateTitle": "Atualizar {{name}}",
         "restoreTitle": "Restaurar {{name}}",
         "targetUser": "Utilizador Alvo: {{user}}",
@@ -755,43 +755,43 @@
           "noRestores": "Nenhuma restauração"
         },
         "status": {
-          "active": "Active",
-          "inactive": "Inactive",
-          "inactiveBadge": "Inactive Badge",
+          "active": "Verdadeiro",
+          "inactive": "Falso",
+          "inactiveBadge": "Inativo",
           "somethingWentWrong": "Algo correu mal!"
         },
         "actions": {
-          "reRun": "Re Run",
+          "reRun": "Executar novamente",
           "reRunConfirm": "Executar novamente {{name}}",
-          "reRunMessage": "Re Run Message",
+          "reRunMessage": "Tem a certeza de que pretende executar novamente esta cópia de segurança?",
           "delete": "Eliminar",
           "deleteConfirm": "Eliminar {{name}}",
-          "deleteMessage": "Delete Message",
+          "deleteMessage": "Tem a certeza de que pretende eliminar esta cópia de segurança?",
           "editTitle": "Editar Cópia de Segurança",
           "restoreTitle": "Restaurar Cópia de Segurança"
         },
         "form": {
-          "nameLabel": "Name Label",
-          "nameHelper": "Name Helper",
-          "userAccountLabel": "User Account Label",
-          "cronExpressionLabel": "Cron Expression Label",
-          "cronHelperBefore": "Cron Helper Before",
-          "cronHelperAfter": "Cron Helper After",
-          "keepRecentLabel": "Keep Recent Label",
-          "activeLabel": "Active Label",
-          "backupButton": "Backup Button",
-          "updateButton": "Update Button",
-          "cancelButton": "Cancel Button",
-          "submittingButton": "Submitting Button",
-          "backupVersionLabel": "Backup Version Label",
+          "nameLabel": "Nome",
+          "nameHelper": "O nome único da cópia de segurança para gestão.",
+          "userAccountLabel": "Conta de utilizador",
+          "cronExpressionLabel": "Expressão cron",
+          "cronHelperBefore": "Pode utilizar",
+          "cronHelperAfter": "para definir uma expressão cron.",
+          "keepRecentLabel": "Manter recentes",
+          "activeLabel": "Ativo",
+          "backupButton": "Cópia de segurança",
+          "updateButton": "Atualizar",
+          "cancelButton": "Cancelar",
+          "submittingButton": "Aguarde...",
+          "backupVersionLabel": "Versão da cópia de segurança",
           "restoreButton": "Restaurar cópia de segurança",
           "keepWeeklyHelper": "Mantém também a primeira cópia de segurança de cada uma das últimas N semanas. 0 não mantém nenhuma.",
           "keepWeeklyLabel": "Manter semanais"
         },
         "restore": {
-          "passTypeIds": "Pass Type Ids",
+          "passTypeIds": "IDs de tipo de passe",
           "passes": "Passes",
-          "vouchers": "Vouchers",
+          "vouchers": "Cupões",
           "programs": "Programas",
           "orders": "Encomendas",
           "eposnow": "EposNow",
@@ -807,42 +807,42 @@
         }
       },
       "configuration": {
-        "title": "Title"
+        "title": "Configuração"
       },
       "reports": {
-        "title": "Title",
+        "title": "Relatórios",
         "list": {
           "eposnowTransactionsSummaryAll": "Resumo de transações do EposNow para todos os programas",
           "shopifyTransactionsSummaryAll": "Resumo de transações do Shopify para todos os programas"
         },
-        "processingPrefix": "Processing Prefix",
-        "processingSuffix": "Processing Suffix"
+        "processingPrefix": "A processar",
+        "processingSuffix": "relatório. Será enviado por e-mail em breve"
       },
       "users": {
         "title": "Utilizadores",
         "pages": {
           "list": "Utilizadores",
-          "new": "New",
-          "edit": "Edit",
+          "new": "Novo utilizador",
+          "edit": "Atualizar utilizador",
           "view": "Utilizador",
           "delete": "Eliminar Utilizador"
         },
         "table": {
-          "id": "Id",
+          "id": "ID",
           "username": "Nome de utilizador",
           "email": "E-mail",
           "registeredAt": "Registado em",
           "pricePlan": "Plano de preço",
           "roles": "Funções",
           "actions": "Ações",
-          "empty": "Empty",
-          "roleAdmin": "Role Admin",
-          "roleLoyalty": "Role Loyalty",
+          "empty": "Sem clientes",
+          "roleAdmin": "admin",
+          "roleLoyalty": "fidelização",
           "active": "Ativos",
           "archived": "Arquivados"
         },
         "actions": {
-          "signInAsUser": "Sign In As User",
+          "signInAsUser": "Iniciar sessão como utilizador",
           "signInAsUserLoading": "A iniciar sessão como {{email}} ...",
           "login": "Iniciar sessão",
           "edit": "Editar",
@@ -852,8 +852,8 @@
           "unarchive": "Desarquivar"
         },
         "totalUsers": "Utilizadores totais: {{total}}",
-        "createButton": "Create Button",
-        "searchPlaceholder": "Search Placeholder",
+        "createButton": "Criar novo utilizador",
+        "searchPlaceholder": "Pesquisar utilizador...",
         "deleteForm": {
           "title": "Eliminar {{userDisplayName}}"
         },
@@ -866,7 +866,7 @@
           "location": "Localização",
           "website": "Site",
           "registeredAt": "Registado em",
-          "apiAccess": "Public API Access",
+          "apiAccess": "Acesso à API pública",
           "apiBilling": "Faturação de API",
           "apiFrozen": "Chaves Public API congeladas",
           "apiEntitled": "Com acesso",
@@ -919,42 +919,42 @@
           }
         },
         "form": {
-          "businessLabel": "Business Label",
-          "firstNameLabel": "First Name Label",
-          "lastNameLabel": "Last Name Label",
-          "locationLabel": "Location Label",
-          "websiteLabel": "Website Label",
-          "usernameLabel": "Username Label",
-          "emailLabel": "Email Label",
-          "passwordLabel": "Password Label",
-          "passwordHelper": "Password Helper",
-          "administratorLabel": "Administrator Label",
-          "activeLabel": "Active Label",
-          "betaUserLabel": "Beta User Label",
-          "sendLoginCredentialsLabel": "Send Login Credentials Label",
-          "scheduledBackupLabel": "Scheduled Backup Label",
-          "submitButton": "Submit Button",
-          "submittingButton": "Submitting Button",
-          "cancelButton": "Cancel Button"
+          "businessLabel": "Empresa",
+          "firstNameLabel": "Nome",
+          "lastNameLabel": "Apelido",
+          "locationLabel": "Localização",
+          "websiteLabel": "Sítio web",
+          "usernameLabel": "Nome de utilizador",
+          "emailLabel": "Endereço de e-mail",
+          "passwordLabel": "Palavra-passe",
+          "passwordHelper": "Deixe em branco para manter a palavra-passe atual",
+          "administratorLabel": "Administrador",
+          "activeLabel": "Ativo",
+          "betaUserLabel": "Utilizador beta",
+          "sendLoginCredentialsLabel": "Enviar credenciais de início de sessão",
+          "scheduledBackupLabel": "Cópia de segurança agendada",
+          "submitButton": "Submeter",
+          "submittingButton": "Aguarde...",
+          "cancelButton": "Cancelar"
         },
         "delete": {
-          "confirmation": "Confirmation",
-          "warningTitle": "Warning Title",
-          "warningDescription": "Warning Description",
-          "warningItemPassTypeIds": "Warning Item Pass Type Ids",
-          "warningItemPrograms": "Warning Item Programs",
-          "warningItemEvents": "Warning Item Events",
-          "warningItemTemplates": "Warning Item Templates",
-          "confirmCheckboxLabel": "Confirm Checkbox Label",
-          "cancelButton": "Cancel Button",
-          "confirmButton": "Confirm Button"
+          "confirmation": "Confirme a eliminação",
+          "warningTitle": "Aviso",
+          "warningDescription": "Todos os dados associados serão eliminados permanentemente. Esta ação não pode ser anulada.",
+          "warningItemPassTypeIds": "IDs de tipo de passe",
+          "warningItemPrograms": "Programas",
+          "warningItemEvents": "Eventos",
+          "warningItemTemplates": "Modelos",
+          "confirmCheckboxLabel": "Confirmar eliminação",
+          "cancelButton": "Cancelar",
+          "confirmButton": "Eliminar"
         }
       },
       "aiAdvisor": {
-        "errorTitle": "Error Title",
+        "errorTitle": "Erro de ligação",
         "retryConnection": "Tentar novamente a ligação",
-        "loadingTitle": "Loading Title",
-        "loadingDescription": "Loading Description",
+        "loadingTitle": "A carregar dados de fidelização",
+        "loadingDescription": "A ligar à API da Loyalty Dog...",
         "aiConnected": "IA ligada",
         "aiDisconnected": "IA desligada",
         "aiStatus": "Estado da IA",
@@ -971,57 +971,57 @@
       },
       "shopify": {
         "plans": {
-          "title": "Title",
-          "empty": "Empty",
+          "title": "Planos Shopify",
+          "empty": "Nenhum plano Shopify",
           "table": {
             "name": "Nome",
             "price": "Preço",
             "type": "Tipo",
             "trialDays": "Dias de teste",
             "actions": "Ações",
-            "empty": "Empty"
+            "empty": "(Vazio)"
           },
           "actions": {
             "edit": "Editar",
             "delete": "Eliminar"
           },
           "confirm": {
-            "deleteTitle": "Delete Title",
-            "deleteMessage": "Delete Message"
+            "deleteTitle": "Eliminar",
+            "deleteMessage": "Tem a certeza de que pretende eliminar este plano Shopify?"
           },
           "form": {
             "title": "Planos Shopify",
-            "newTitle": "New Title",
+            "newTitle": "Novo plano Shopify",
             "updateTitle": "Atualizar {{planName}}",
-            "nameLabel": "Name Label",
-            "typeLabel": "Type Label",
-            "typeOneTimeFee": "Type One Time Fee",
-            "typeSubscriptionFee": "Type Subscription Fee",
-            "priceLabel": "Price Label",
-            "priceHelper": "Price Helper",
-            "trialDaysLabel": "Trial Days Label",
-            "testingModeLabel": "Testing Mode Label",
-            "testingModeHelper": "Testing Mode Helper",
-            "testShopDomainsLabel": "Test Shop Domains Label",
-            "testShopDomainsHelper": "Test Shop Domains Helper",
-            "defaultPlanLabel": "Default Plan Label",
-            "defaultPlanHelper": "Default Plan Helper",
-            "submitButton": "Submit Button",
-            "submittingButton": "Submitting Button",
-            "cancelButton": "Cancel Button"
+            "nameLabel": "Nome",
+            "typeLabel": "Tipo",
+            "typeOneTimeFee": "Taxa única",
+            "typeSubscriptionFee": "Taxa de subscrição",
+            "priceLabel": "Preço",
+            "priceHelper": "O preço mínimo é $0,50 USD",
+            "trialDaysLabel": "Dias de teste",
+            "testingModeLabel": "Modo de teste",
+            "testingModeHelper": "Ativar o modo de teste para este plano",
+            "testShopDomainsLabel": "Domínios de loja de teste",
+            "testShopDomainsHelper": "Introduza os domínios da loja (um por linha) que utilizarão este plano de teste",
+            "defaultPlanLabel": "Plano predefinido",
+            "defaultPlanHelper": "Definir como plano predefinido para novas lojas",
+            "submitButton": "Guardar plano",
+            "submittingButton": "A guardar...",
+            "cancelButton": "Cancelar"
           }
         }
       }
     },
     "auth": {
       "forgotPassword": {
-        "title": "Enter your email to reset your password",
-        "description": "Description",
+        "title": "Esqueceu-se da palavra-passe?",
+        "description": "Não se preocupe. Introduza o seu e-mail e enviaremos instruções para redefinir a palavra-passe.",
         "emailLabel": "Endereço de e-mail",
         "submitButton": "Repor palavra-passe",
         "submittingButton": "Aguarde...",
-        "successMessage": "Password reset link sent to your email.",
-        "alreadyHaveAccount": "Already Have Account",
+        "successMessage": "Foi enviado para o seu e-mail uma mensagem com a ligação para redefinir a palavra-passe.",
+        "alreadyHaveAccount": "Já tem uma conta?",
         "signInLink": "Iniciar sessão",
         "pageTitle": "Palavra-passe Esquecida"
       },
@@ -1030,8 +1030,8 @@
         "invalidPassword": "Palavra-passe inválida",
         "passwordEmpty": "A palavra-passe não pode estar vazia.",
         "invalidCredentials": "Credenciais de autenticação inválidas.",
-        "title": "Use your email and password to sign in",
-        "description": "Description",
+        "title": "Iniciar sessão",
+        "description": "Utilize o seu e-mail e palavra-passe para iniciar sessão",
         "emailLabel": "Endereço de e-mail",
         "passwordLabel": "Palavra-passe",
         "rememberMe": "Lembre-se de mim",
@@ -1051,58 +1051,58 @@
         "sessionRequiredError": "Inicie sessão para aceder a esta página."
       },
       "layout": {
-        "maintenanceMessage": "Maintenance Message"
+        "maintenanceMessage": "O serviço está em manutenção. Voltaremos em breve!"
       },
       "clover": {
         "pageTitle": "Instalar LoyaltyDog ({{marketCode}})",
         "merchantId": "ID do Comerciante: {{merchantId}}",
-        "continueWithEmail": "Continue With Email",
+        "continueWithEmail": "Continuar com o seu e-mail Clover",
         "connectTo": "Conectar a {{name}} ({{email}})",
-        "connectToExistingAccount": "Connect To Existing Account",
+        "connectToExistingAccount": "Ligar a uma conta existente",
         "back": "Voltar",
         "loginHelperText": "Introduza as suas credenciais da conta LoyaltyDog para ligar à sua conta Clover",
         "emailLabel": "Endereço de e-mail",
         "passwordLabel": "Palavra-passe",
         "submittingButton": "Aguarde...",
-        "loginAndContinue": "Sign in and continue"
+        "loginAndContinue": "Iniciar sessão e continuar"
       },
       "shopify": {
-        "pageTitle": "Connect to Shopify",
-        "continueWithEmail": "Continue With Email",
+        "pageTitle": "Instalar LoyaltyDog",
+        "continueWithEmail": "Continuar com o seu e-mail Shopify",
         "connectTo": "Conectar a {{name}} ({{email}})",
-        "connectToExistingAccount": "Connect To Existing Account",
+        "connectToExistingAccount": "Ligar a uma conta existente",
         "back": "Voltar",
         "loginHelperText": "Introduza as suas credenciais da conta LoyaltyDog para ligar à sua loja Shopify",
         "emailLabel": "Endereço de e-mail",
         "passwordLabel": "Palavra-passe",
         "submittingButton": "Aguarde...",
-        "loginAndContinue": "Sign in and continue",
-        "shopifyStoreLabel": "Shopify Store Label",
+        "loginAndContinue": "Iniciar sessão e continuar",
+        "shopifyStoreLabel": "A sua loja Shopify",
         "installButton": "Install app"
       },
       "resetPassword": {
-        "title": "Title",
+        "title": "Redefinir palavra-passe",
         "newPasswordLabel": "Nova palavra-passe",
         "confirmPasswordLabel": "Confirmar palavra-passe",
         "submitButton": "Repor palavra-passe",
         "submittingButton": "Aguarde...",
         "successMessage": "A sua palavra-passe foi alterada com sucesso.",
-        "alreadyHaveAccount": "Already Have Account",
-        "signInLink": "Sign In Link"
+        "alreadyHaveAccount": "Já tem uma conta?",
+        "signInLink": "Iniciar sessão"
       },
       "register": {
-        "title": "Create an account with your email and password",
-        "description": "Description",
+        "title": "Registar",
+        "description": "Crie uma conta com o seu e-mail e palavra-passe",
         "otpSent": "Um novo OTP foi enviado para {{email}}",
         "somethingWentWrong": "Algo correu mal. Tente novamente mais tarde.",
-        "resendOtp": "Resend Otp",
+        "resendOtp": "Clique aqui para enviar um novo",
         "businessNameLabel": "Nome do negócio",
         "emailLabel": "Endereço de e-mail",
         "passwordLabel": "Palavra-passe",
         "confirmPasswordLabel": "Confirmar palavra-passe",
         "acceptTerms": "Aceito",
         "termsAndConditions": "Termos e Condições",
-        "submitButton": "Sign up",
+        "submitButton": "Registar",
         "submittingButton": "Aguarde...",
         "alreadyHaveAccount": "Já tem uma conta?",
         "signInLink": "Iniciar sessão",
@@ -1116,17 +1116,17 @@
         "title": "Chaves de API",
         "pages": {
           "list": "Chaves de API",
-          "new": "New",
-          "edit": "Edit"
+          "new": "Nova chave de aplicação",
+          "edit": "Editar chave de aplicação"
         },
         "table": {
           "name": "Nome",
           "appKey": "Chave da aplicação",
-          "passTypeIds": "Pass Type Ids",
+          "passTypeIds": "IDs de tipo de passe",
           "passTemplates": "Modelos de passes",
           "actions": "Ações",
-          "empty": "Empty",
-          "emptyName": "Empty Name",
+          "empty": "Nenhuma chave de aplicação",
+          "emptyName": "(Vazio)",
           "lastUsed": "Última utilização",
           "neverUsed": "Nunca"
         },
@@ -1136,16 +1136,16 @@
           "rotate": "Rodar"
         },
         "form": {
-          "nameLabel": "Name Label",
-          "fullAccessLabel": "Full Access Label",
-          "allowedTemplatesLabel": "Allowed Templates Label",
-          "allowedPassTypeIdsLabel": "Allowed Pass Type Ids Label",
-          "submitButton": "Submit Button",
-          "submitButtonLoading": "Submit Button Loading",
-          "cancelButton": "Cancel Button",
-          "deleteConfirmMessage": "Delete Confirm Message",
-          "deleteConfirmNo": "Delete Confirm No",
-          "deleteConfirmYes": "Delete Confirm Yes",
+          "nameLabel": "Nome",
+          "fullAccessLabel": "Acesso total",
+          "allowedTemplatesLabel": "Modelos permitidos",
+          "allowedPassTypeIdsLabel": "IDs de tipo de passe permitidos",
+          "submitButton": "Submeter",
+          "submitButtonLoading": "Aguarde...",
+          "cancelButton": "Cancelar",
+          "deleteConfirmMessage": "Tem a certeza de que pretende eliminar esta chave de aplicação?",
+          "deleteConfirmNo": "Não, cancelar",
+          "deleteConfirmYes": "Sim, confirmar eliminação",
           "secretOnceTitle": "Copie agora o seu segredo de API",
           "secretOnceWarning": "Esta é a única vez que este segredo será mostrado. Copie-o agora — depois de sair ou atualizar esta página, não será possível recuperá-lo.",
           "secretOnceDone": "Concluído",
@@ -1161,7 +1161,7 @@
         }
       },
       "passes": {
-        "title": "Title",
+        "title": "Passes",
         "pages": {
           "list": "Passes",
           "view": "Ver Passe",
@@ -1182,83 +1182,83 @@
           "delete": "Eliminar",
           "view": "Ver"
         },
-        "noData": "No Data",
+        "noData": "Nenhum passe encontrado",
         "search": {
-          "cardHeader": "Card Header",
-          "placeholder": "Placeholder",
-          "searchButton": "Search Button",
-          "searchingButton": "Searching Button",
-          "errorMessage": "Error Message"
+          "cardHeader": "Pesquisar passe",
+          "placeholder": "Introduza o pid do passe, o número de série, o número do cartão...",
+          "searchButton": "Pesquisar",
+          "searchingButton": "A pesquisar...",
+          "errorMessage": "Valor incorreto"
         },
         "form": {
-          "submitButton": "Submit Button",
-          "submitButtonLoading": "Submit Button Loading",
-          "cancelButton": "Cancel Button"
+          "submitButton": "Submeter",
+          "submitButtonLoading": "A guardar...",
+          "cancelButton": "Cancelar"
         },
         "edit": {
-          "title": "Title"
+          "title": "Editar passe"
         },
         "status": {
           "title": "Atualizar Estado",
-          "statusLabel": "Status Label",
-          "statusValid": "Status Valid",
-          "statusInvalid": "Status Invalid",
-          "statusRedeemed": "Status Redeemed",
-          "statusExpired": "Status Expired",
-          "statusLocked": "Status Locked",
-          "statusUnpaid": "Status Unpaid",
-          "statusIncomplete": "Status Incomplete",
-          "updateButton": "Update Button",
-          "cancelButton": "Cancel Button"
+          "statusLabel": "Estado",
+          "statusValid": "Válido",
+          "statusInvalid": "Inválido",
+          "statusRedeemed": "Resgatado",
+          "statusExpired": "Expirado",
+          "statusLocked": "Bloqueado",
+          "statusUnpaid": "Não pago",
+          "statusIncomplete": "Incompleto",
+          "updateButton": "Atualizar",
+          "cancelButton": "Cancelar"
         },
         "detail": {
-          "passTitle": "Pass Title",
-          "tabGeneral": "Tab General",
-          "tabData": "Tab Data",
-          "tabScanHistory": "Tab Scan History",
-          "tabImages": "Tab Images",
-          "tabSource": "Tab Source",
-          "deleteConfirm": "Delete Confirm",
-          "deleteMessage": "Delete Message",
+          "passTitle": "Passe",
+          "tabGeneral": "Geral",
+          "tabData": "Dados",
+          "tabScanHistory": "Histórico de leituras",
+          "tabImages": "Imagens",
+          "tabSource": "Origem",
+          "deleteConfirm": "Confirmar ação",
+          "deleteMessage": "Tem a certeza de que pretende eliminar este passe?",
           "template": "Modelo",
-          "passTypeId": "Pass Type Id",
+          "passTypeId": "ID de tipo de passe",
           "serialNumber": "Número de série",
           "createdAt": "Criado em",
           "lastUpdated": "Última atualização",
           "expiresAt": "Expira em",
           "status": "Estado",
-          "updateStatusLink": "Update Status Link",
+          "updateStatusLink": "Atualizar estado",
           "registrations": "Registos",
           "shortlink": "Ligação curta",
-          "scanToAdd": "Scan To Add",
-          "noValues": "No Values",
-          "tableHeaderPidNumber": "Table Header Pid Number",
-          "tableHeaderTime": "Table Header Time",
-          "tableHeaderScanner": "Table Header Scanner",
-          "tableHeaderAction": "Table Header Action",
-          "tableHeaderDetails": "Table Header Details",
-          "noScans": "No Scans",
-          "unknownScanner": "Unknown Scanner",
-          "saveButton": "Save Button",
+          "scanToAdd": "Leia para adicionar",
+          "noValues": "Sem valores",
+          "tableHeaderPidNumber": "Número PID",
+          "tableHeaderTime": "Hora",
+          "tableHeaderScanner": "Leitor",
+          "tableHeaderAction": "Ação",
+          "tableHeaderDetails": "Detalhes",
+          "noScans": "Sem leituras",
+          "unknownScanner": "Desconhecido",
+          "saveButton": "Guardar",
           "devicePrefix": "Dispositivo",
           "previewAlt": "Pré-visualização"
         }
       },
       "passTypes": {
-        "title": "Title",
+        "title": "IDs de tipo de passe",
         "pages": {
           "list": "IDs de Tipo de Passe",
-          "new": "New",
+          "new": "Novo ID de tipo de passe",
           "edit": "Editar ID de Tipo de Passe",
           "delete": "Eliminar ID de Tipo de Passe"
         },
         "table": {
-          "passTypeId": "Pass Type Id",
+          "passTypeId": "ID de tipo de passe",
           "organization": "Organização",
           "teamIdentifier": "Identificador da equipa",
           "certificateExpiration": "Expiração do certificado",
           "actions": "Ações",
-          "empty": "Empty"
+          "empty": "Nenhum ID de tipo de passe"
         },
         "actions": {
           "edit": "Editar",
@@ -1266,71 +1266,71 @@
           "renew": "Renovar"
         },
         "renewConfirm": "Renovar {{passTypeIdentifier}}",
-        "renewMessage": "Renew Message",
+        "renewMessage": "Tem a certeza de que pretende renovar este identificador de tipo de passe? A Apple permite no máximo 5 certificados válidos por identificador. Não precisa de renovar se já tiver um certificado válido.",
         "deleteConfirmTitle": "Eliminar {{passTypeIdentifier}}",
-        "deleteConfirmMessage": "Delete Confirm Message",
-        "gettingStartedTitle": "Getting Started Title",
-        "helperText": "Helper Text",
+        "deleteConfirmMessage": "ATENÇÃO: está prestes a eliminar um ID de tipo de passe. Sem um ID de tipo de passe, os passes não podem ser assinados nem utilizados. Por isso, todos os modelos e passes associados serão eliminados permanentemente dos nossos servidores.",
+        "gettingStartedTitle": "Comece por adicionar um ID de tipo de passe.",
+        "helperText": "Registe um identificador de tipo de passe (Pass Type ID) para cada tipo de passe que criar (por exemplo, cartões de oferta). Registar os seus IDs de tipo de passe permite gerar certificados emitidos pela Apple, utilizados para assinar digitalmente e enviar atualizações aos seus passes, e permite que o Apple Wallet/Passbook os reconheça.",
         "tabs": {
           "wizard": "Assistente",
           "assistedUpload": "Carregamento assistido",
           "manualImport": "Importação manual"
         },
-        "wizardTitle": "Wizard Title",
-        "uploadTitle": "Upload Title",
-        "importTitle": "Import Title",
+        "wizardTitle": "Criar certificado LoyaltyDog",
+        "uploadTitle": "Carregar certificado",
+        "importTitle": "Importar certificado",
         "new": {
           "assistedUpload": {
-            "step1": "Step1",
-            "step1Link": "Step1 Link",
-            "step2": "Step2",
-            "step3": "Step3",
-            "step3Link": "Step3 Link",
-            "step4": "Step4",
-            "step5": "Step5",
-            "step6": "Step6"
+            "step1": "Inicie sessão com o seu Apple ID e vá para",
+            "step1Link": "Certificados, identificadores e perfis",
+            "step2": "Registe um novo ID de tipo de passe se ainda não tiver um",
+            "step3": "Descarregue a sua",
+            "step3Link": "Pedido de assinatura de certificado (CSR)",
+            "step4": "Localize o ID de tipo de passe na lista de identificadores, abra-o e prima Criar certificado",
+            "step5": "Carregue o seu pedido de assinatura de certificado no portal de programadores da Apple e prima Continuar",
+            "step6": "Descarregue o certificado do portal de programadores da Apple e carregue-o aqui."
           }
         },
         "sideCard": {
-          "title": "Title",
-          "helperText": "Helper Text"
+          "title": "Novo ID de tipo de passe",
+          "helperText": "Para utilização em produção, recomenda-se vivamente que utilize o seu próprio ID de tipo de passe. Precisa de uma conta de programador iOS."
         },
         "edit": {
           "title": "Editar ID de Tipo de Passe",
-          "infoLabel": "Info Label",
-          "infoText": "Info Text",
-          "warningText": "Warning Text",
-          "submitButton": "Submit Button"
+          "infoLabel": "Nota:",
+          "infoText": "O nome da organização será atualizado no seu ID de tipo de passe. O nome atual da organização é",
+          "warningText": "O novo nome da organização será utilizado nos passes criados a partir de agora. Os passes emitidos com o nome antigo podem continuar a utilizá-lo mesmo depois de atualizados. Não deve alterar o nome da organização com frequência.",
+          "submitButton": "Atualizar"
         },
         "delete": {
-          "confirmationLabel": "Confirmation Label",
+          "confirmationLabel": "Confirmação",
           "confirmText": "Por favor, digite {{passTypeIdentifier}} para confirmar a eliminação.",
-          "warningText": "Warning Text",
-          "cautionLabel": "Caution Label",
-          "submitButton": "Submit Button",
-          "cancelButton": "Cancel Button"
+          "warningText": "Todos os modelos e passes associados serão eliminados permanentemente!",
+          "cautionLabel": "ATENÇÃO:",
+          "submitButton": "Submeter",
+          "cancelButton": "Cancelar"
         },
         "newForm": {
           "upload": {
-            "certificateLabel": "Certificate Label",
-            "uploadButton": "Upload Button",
-            "cancelButton": "Cancel Button"
+            "certificateLabel": "Certificado (*.cer)",
+            "uploadButton": "Carregar",
+            "cancelButton": "Cancelar"
           },
           "import": {
-            "certificateLabel": "Certificate Label",
-            "certificateHelper": "Certificate Helper",
-            "passwordLabel": "Password Label",
-            "importButton": "Import Button",
-            "cancelButton": "Cancel Button"
+            "certificateLabel": "Certificado do passe (ficheiro .p12)",
+            "certificateHelper": "Pode criar o tipo de passe manualmente, exportar e carregar aqui o ficheiro p12.",
+            "passwordLabel": "Palavra-passe",
+            "importButton": "Importar",
+            "cancelButton": "Cancelar"
           },
           "wizard": {
-            "passTypeIdLabel": "Pass Type Id Label",
-            "passTypeIdHelper": "Pass Type Id Helper",
-            "certificateNameLabel": "Certificate Name Label",
-            "certificateNameHelper": "Certificate Name Helper",
-            "createButton": "Create Button",
-            "creatingButton": "Creating Button",
-            "cancelButton": "Cancel Button"
+            "passTypeIdLabel": "ID de tipo de passe",
+            "passTypeIdHelper": "Recomendamos utilizar uma cadeia no estilo de domínio invertido (por exemplo, pass.dog.loyalty.merchant).",
+            "certificateNameLabel": "Nome do certificado",
+            "certificateNameHelper": "Não pode utilizar caracteres especiais como @, &, *, ', \", -.",
+            "createButton": "Criar",
+            "creatingButton": "Aguarde...",
+            "cancelButton": "Cancelar"
           }
         }
       }
@@ -1340,13 +1340,13 @@
     "title": "Modelos",
     "pages": {
       "list": "Modelos",
-      "new": "New",
+      "new": "Novo modelo",
       "view": "Modelo",
       "edit": "Personalizar",
       "delete": "Eliminar Modelo",
-      "newPass": "New Pass",
-      "push": "Push",
-      "duplicate": "Duplicate"
+      "newPass": "Criar passe a partir do modelo",
+      "push": "Enviar notificação push",
+      "duplicate": "Duplicar modelo"
     },
     "table": {
       "id": "ID",
@@ -1365,7 +1365,7 @@
     "form": {
       "templateName": "Nome do modelo",
       "templateNameHelper": "Template name helper",
-      "passDescription": "Description",
+      "passDescription": "Descrição do passe",
       "passDescriptionHelper": "Description helper",
       "icon": "Ícone",
       "iconHelper": "Icon helper",
@@ -1410,7 +1410,7 @@
     "delete": {
       "confirmMessage": "Tem a certeza de que pretende eliminar este modelo?",
       "warningTitle": "Aviso",
-      "warningMessage": "Warning Message",
+      "warningMessage": "Todos os passes deste modelo serão eliminados permanentemente. Esta ação não pode ser anulada.",
       "cancelButton": "Cancel",
       "confirmButton": "Delete"
     },
@@ -1600,8 +1600,8 @@
       }
     },
     "vouchers": {
-      "title": "Vouchers",
-      "noVouchers": "Nenhum voucher",
+      "title": "Cupões",
+      "noVouchers": "Nenhum cupão",
       "tableHeaderName": "Nome",
       "tableHeaderStatus": "Estado",
       "tableHeaderType": "Tipo",
@@ -1682,7 +1682,7 @@
       "statusBanner": {
         "configuring": "Aguarde! Estamos a preparar tudo para si...",
         "uninstalledTitle": "Desinstalou a aplicação Loyalty Dog.",
-        "uninstalledDescription": "Parece que desinstalou a aplicação Loyalty Dog. Somos tristes em vê-lo partir! Se foi um erro ou se deseja continuar a desfrutar das nossas recompensas de fidelização e ofertas especiais, pode reinstalar facilmente a aplicação com apenas um clique.",
+        "uninstalledDescription": "Parece que desinstalou a aplicação Loyalty Dog. Somos tristes em vê-lo partir! Se foi um erro ou se deseja continuar a desfrutar das nossas prémios de fidelização e ofertas especiais, pode reinstalar facilmente a aplicação com apenas um clique.",
         "reinstallButton": "Reinstalar Loyalty Dog"
       },
       "settingsForm": {
@@ -1814,13 +1814,13 @@
       "heading": "Tem a certeza que quer alterar o fornecedor de IA?\n\n",
       "from": "De: {{displayName}} ({{modelName}})\n",
       "to": "Para: {{displayName}} ({{modelName}})\n\n",
-      "warning": "Esta alteração afetará todos os utilizadores do AI Advisor imediatamente."
+      "warning": "Esta alteração afetará imediatamente todos os utilizadores do Consultor de IA."
     },
     "success": {
       "providerChanged": "Fornecedor de IA alterado para {{activeProvider}}. As alterações estão agora ativas."
     },
     "title": "Definições de IA",
-    "description": "Configure o modelo de IA utilizado pelo Scout (AI Advisor). Todos os modelos são alimentados pelo OpenRouter. As alterações têm efeito imediatamente sem necessidade de reimplementação.",
+    "description": "Configure o modelo de IA utilizado pelo Scout (Consultor de IA). Todos os modelos são alimentados pelo OpenRouter. As alterações têm efeito imediatamente sem necessidade de reimplementação.",
     "form": {
       "activeModel": "Modelo Ativo"
     },
@@ -1958,7 +1958,7 @@
     },
     "notEnabled": {
       "title": "Public API não ativada",
-      "body": "O Public API Access em produção é um produto pago à parte. Um plano padrão LoyaltyDog ou POS não o inclui. Subscreva para receber credenciais públicas. O seu programa de fidelização e a integração com a plataforma suportada continuam a funcionar em qualquer caso.",
+      "body": "O Acesso à API pública em produção é um produto pago à parte. Um plano padrão LoyaltyDog ou POS não o inclui. Subscreva para receber credenciais públicas. O seu programa de fidelização e a integração com a plataforma suportada continuam a funcionar em qualquer caso.",
       "docs": "Ver documentação da API"
     },
     "legacyKeys": {
@@ -1966,7 +1966,7 @@
       "description": "Chaves de aplicação JWT utilizadas pelo POS e por ferramentas internas. Não são credenciais da Public API e só são visíveis para o pessoal."
     },
     "billing": {
-      "heading": "Public API Access",
+      "heading": "Acesso à API pública",
       "description": "Crie aplicações e integrações no LoyaltyDog. Trata-se de um produto pago, não de uma cobrança por uma chave de API.",
       "subscribe": "Subscrever",
       "manageBilling": "Gerir faturação",
@@ -2020,13 +2020,13 @@
       },
       "heading": "A sua atividade",
       "notEntitled": {
-        "description": "Não está subscrito a Public API Access. A atividade abaixo reflete a sua utilização da plataforma, POS e painel."
+        "description": "Não está subscrito a Acesso à API pública. A atividade abaixo reflete a sua utilização da plataforma, POS e painel."
       },
       "entitled": {
         "description": "A sua utilização de Public API é apresentada separadamente da sua outra atividade de plataforma abaixo."
       },
       "channel": {
-        "public": "Public API",
+        "public": "API pública",
         "legacy": "Plataforma / POS",
         "dashboard": "Painel"
       },
@@ -2832,7 +2832,7 @@
       "applyConditionMax": "O valor do artigo mais caro",
       "applyConditionMin": "O valor do artigo mais barato",
       "onlyOnBirthday": "Disponível apenas no Aniversário?",
-      "removeReward": "Remover esta recompensa",
+      "removeReward": "Remover este prémio",
       "addReward": "Adicionar mais recompensa"
     },
     "new": {
@@ -2966,9 +2966,9 @@
       "changePoints": "Alterar Pontos",
       "offerReceived": "Oferta Recebida",
       "offerRedeemed": "Oferta Resgatada",
-      "voucherReceived": "Voucher Recebido",
-      "voucherRedeemed": "Voucher Resgatado",
-      "voucherExpired": "Voucher Expirado",
+      "voucherReceived": "Cupão recebido",
+      "voucherRedeemed": "Cupão resgatado",
+      "voucherExpired": "Cupão expirado",
       "pointsRedeemed": "Pontos Resgatados",
       "rewardRedeemed": "Recompensa Resgatada",
       "offerExpired": "Oferta Expirada",

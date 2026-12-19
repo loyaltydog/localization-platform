@@ -192,10 +192,10 @@
     "footer_copyright": "&copy; 2025 LoyaltyDog. Todos os direitos reservados."
   },
   "voucher_received": {
-    "subject": "Recebeu um voucher especial!",
+    "subject": "Recebeu um cupão especial!",
     "greeting": "Olá {{ name }},",
-    "voucher_heading": "recebeu um voucher especial de {{ programName }}!",
-    "voucher_intro": "Estamos entusiasmados por partilhar esta oferta exclusiva consigo. Utilize o voucher abaixo na sua próxima compra e desfrute de uma poupança extra!",
+    "voucher_heading": "recebeu um cupão especial de {{ programName }}!",
+    "voucher_intro": "Estamos entusiasmados por partilhar esta oferta exclusiva consigo. Utilize o cupão abaixo na sua próxima compra e desfrute de uma poupança extra!",
     "expiration_label": "Expira:",
     "redemption_steps_heading": "<strong>Aqui está como começar:</strong>",
     "redemption_step_1": "Clique na ligação abaixo para descarregar o seu passe digital.",
@@ -203,23 +203,23 @@
     "redemption_step_3": "Apresente o seu passe no momento da compra para resgatar o seu vale.",
     "voucher_restriction": "Nota: Este vale é válido apenas para utilização na loja.",
     "redemption_button": "Adicionar à carteira",
-    "help_contact": "Se precisar de ajuda para resgatar o seu voucher ou instalar o passe? Contacte-nos a qualquer momento em <a href=\"mailto:{{ programEmail }}\">{{ programEmail }}</a>.",
+    "help_contact": "Se precisar de ajuda para resgatar o seu cupão ou instalar o passe? Contacte-nos a qualquer momento em <a href=\"mailto:{{ programEmail }}\">{{ programEmail }}</a>.",
     "closing_message": "Desfrute das suas compras!",
     "signoff": "Com os melhores cumprimentos,"
   },
   "welcome_voucher": {
-    "subject": "Bem-vindo ao {{ programName }}! O seu voucher de boas-vindas está pronto",
+    "subject": "Bem-vindo ao {{ programName }}! O seu cupão de boas-vindas está pronto",
     "greeting": "Olá {{ name }},",
     "welcome_message": "Bem-vindo a bordo! Para lhe agradecer por se ter juntado a nós, preparámos um presente especial só para si:",
     "expiration_label": "Expira:",
-    "voucher_intro": "Pode agora descarregar o seu passe de voucher digital e começar a desfrutar de poupanças exclusivas, prémios de fidelidade e muito mais.",
+    "voucher_intro": "Pode agora descarregar o seu passe de cupão digital e começar a desfrutar de poupanças exclusivas, prémios de fidelidade e muito mais.",
     "redemption_steps_heading": "<strong>Aqui está como começar:</strong>",
     "redemption_step_1": "Clique na ligação abaixo para descarregar o seu passe digital.",
     "redemption_step_2": "Siga as instruções para o adicionar à carteira do seu telemóvel (Apple Wallet ou Google Wallet).",
     "redemption_step_3": "Mostre o seu passe no momento da compra para receber o seu vale de boas-vindas.",
     "voucher_restriction": "Nota: Este vale é válido apenas para utilização na loja.",
     "redemption_button": "Adicionar à carteira",
-    "help_contact": "Se precisar de ajuda para resgatar o seu voucher ou instalar o passe? Contacte-nos a qualquer momento em <a href=\"mailto:{{ programEmail }}\">{{ programEmail }}</a>.",
+    "help_contact": "Se precisar de ajuda para resgatar o seu cupão ou instalar o passe? Contacte-nos a qualquer momento em <a href=\"mailto:{{ programEmail }}\">{{ programEmail }}</a>.",
     "closing_message": "Mais uma vez, obrigado por se juntar ao {{ programName }} - estamos entusiasmados por o ter connosco!",
     "signoff": "Com os melhores cumprimentos,"
   },
@@ -234,10 +234,10 @@
     "redemption_steps_heading": "<strong>Aqui está como começar:</strong>",
     "redemption_step_1": "Clique na ligação abaixo para descarregar o seu passe digital.",
     "redemption_step_2": "Siga as instruções para o adicionar à carteira do seu telemóvel (Apple Wallet ou Google Wallet).",
-    "redemption_step_3": "Mostre o seu passe no momento da compra para resgatar o seu voucher de aniversário.",
+    "redemption_step_3": "Mostre o seu passe no momento da compra para resgatar o seu cupão de aniversário.",
     "voucher_restriction": "Nota: Este vale é válido apenas para utilização na loja.",
     "redemption_button": "Adicionar à carteira",
-    "help_contact": "Se precisar de ajuda para resgatar o seu voucher ou instalar o passe? Contacte-nos a qualquer momento em <a href=\"mailto:{{ programEmail }}\">{{ programEmail }}</a>.",
+    "help_contact": "Se precisar de ajuda para resgatar o seu cupão ou instalar o passe? Contacte-nos a qualquer momento em <a href=\"mailto:{{ programEmail }}\">{{ programEmail }}</a>.",
     "birthday_wishes": "Desejo-vos um aniversário fantástico e um ano maravilhoso pela frente 🎂",
     "signoff": "Com os melhores cumprimentos,"
   },
@@ -554,13 +554,13 @@
   },
   "voucher": {
     "welcome": {
-      "subject": "Aqui está o seu voucher de boas-vindas 🎉"
+      "subject": "Aqui está o seu cupão de boas-vindas 🎉"
     },
     "birthday": {
       "subject": "Feliz aniversário! Desfrute de uma surpresa 🎂"
     },
     "ready": {
-      "subject": "O seu voucher está pronto! 🎁"
+      "subject": "O seu cupão está pronto! 🎁"
     }
   }
 }
