@@ -11,7 +11,7 @@
     "trial": "Start trial"
   },
   "pricing": {
-    "amount": "$29",
+    "amount": "$29 USD",
     "period": "/month",
     "disclaimer": "30-day free trial. Card required. Cancel anytime via Stripe.",
     "channel_note": "Channel partners — billing on their side. See the partner's app market for pricing."
@@ -24,7 +24,7 @@
       },
       "charge": {
         "q": "When am I charged?",
-        "a": "Your card is authorised today (no charge), and the first $29 charge happens 30 days after signup unless you cancel before then."
+        "a": "Your card is authorised today (no charge), and the first $29 USD charge happens 30 days after signup unless you cancel before then."
       }
     }
   },

@@ -218,7 +218,7 @@
     "successCashier": "A new gift card has been created with the combined balance",
     "newConsolidation": "New Consolidation",
     "errorMin2Cards": "Select at least 2 cards",
-    "errorMaxValueFixed": "Total value cannot exceed £10,000",
+    "errorMaxValueFixed": "Total value cannot exceed $10,000",
     "consolidated": "Consolidated {{count}} cards ({{amount}})",
     "consolidationFailed": "Consolidation failed"
   },
