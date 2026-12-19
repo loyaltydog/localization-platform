@@ -815,8 +815,8 @@
           "eposnowTransactionsSummaryAll": "Resumen de transacciones de EposNow para todos los programas",
           "shopifyTransactionsSummaryAll": "Resumen de transacciones de Shopify para todos los programas"
         },
-        "processingPrefix": "Procesando",
-        "processingSuffix": "informe. Se le enviará por correo en breve"
+        "processingPrefix": "Procesando el informe",
+        "processingSuffix": ". Se te enviará por correo en breve."
       },
       "users": {
         "title": "Usuarios",
@@ -1078,7 +1078,7 @@
         "submittingButton": "Por favor espera...",
         "loginAndContinue": "Iniciar sesión y continuar",
         "shopifyStoreLabel": "Tu tienda Shopify",
-        "installButton": "Install app"
+        "installButton": "Instalar"
       },
       "resetPassword": {
         "title": "Restablecer contraseña",
@@ -1266,11 +1266,11 @@
           "renew": "Renovar"
         },
         "renewConfirm": "Renovar {{passTypeIdentifier}}",
-        "renewMessage": "¿Seguro que deseas renovar este identificador de tipo de pase? Apple admite un máximo de 5 certificados válidos por identificador. No necesita renovarlo si ya tiene un certificado válido.",
+        "renewMessage": "¿Seguro que deseas renovar este identificador de tipo de pase? Apple admite un máximo de 5 certificados válidos por identificador. No necesitas renovarlo si ya tienes un certificado válido.",
         "deleteConfirmTitle": "Eliminar {{passTypeIdentifier}}",
         "deleteConfirmMessage": "ATENCIÓN: vas a eliminar un ID de tipo de pase. Sin un ID de tipo de pase, los pases no se pueden firmar ni usar. Por eso, todas las plantillas y pases asociados se eliminarán de forma permanente de nuestros servidores.",
-        "gettingStartedTitle": "Empiece añadiendo un ID de tipo de pase.",
-        "helperText": "Registre un identificador de tipo de pase (Pass Type ID) para cada tipo de pase que cree (por ejemplo, tarjetas de regalo). Registrar sus IDs de tipo de pase le permite generar certificados emitidos por Apple que firman digitalmente y actualizan sus pases, y permiten que Apple Wallet/Passbook los reconozca.",
+        "gettingStartedTitle": "Empieza añadiendo un ID de tipo de pase.",
+        "helperText": "Registra un identificador de tipo de pase (Pass Type ID) para cada tipo de pase que crees (por ejemplo, tarjetas de regalo). Registrar tus IDs de tipo de pase te permite generar certificados emitidos por Apple que firman digitalmente y actualizan tus pases, y permiten que Apple Wallet/Passbook los reconozca.",
         "tabs": {
           "wizard": "Asistente",
           "assistedUpload": "Carga asistida",
@@ -1364,11 +1364,11 @@
     },
     "form": {
       "templateName": "Nombre de plantilla",
-      "templateNameHelper": "Template name helper",
+      "templateNameHelper": "Para uso interno; no será visible al exterior",
       "passDescription": "Descripción del pase",
-      "passDescriptionHelper": "Description helper",
+      "passDescriptionHelper": "Se usará como descripción de los pases que se generen a partir de esta plantilla. Si quieres personalizar la descripción de cada pase, agrega la descripción en los campos siguientes",
       "icon": "Icono",
-      "iconHelper": "Icon helper",
+      "iconHelper": "El icono debe ser de formato cuadrado",
       "passTypeId": "ID de tipo de pase",
       "passStyle": "Estilo de pase",
       "disableAutoPush": "Disable auto push",
@@ -1411,8 +1411,8 @@
       "confirmMessage": "¿Estás seguro de que deseas eliminar esta plantilla?",
       "warningTitle": "Advertencia",
       "warningMessage": "Todos los pases de esta plantilla se eliminarán de forma permanente. Esta acción no se puede deshacer.",
-      "cancelButton": "Cancel",
-      "confirmButton": "Delete"
+      "cancelButton": "Cancelar",
+      "confirmButton": "Eliminar"
     },
     "detail": {
       "analytics": "Análisis",
@@ -3490,7 +3490,7 @@
         "failedReason": "Razón del Fallo",
         "noRecords": "No hay registros calificados.",
         "totalRecords": "Total de Registros",
-        "yes": "Sí",
+        "yes": "Verdadero",
         "no": "Falso"
       },
       "loading": "Cargando datos..."

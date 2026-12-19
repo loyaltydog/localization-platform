@@ -815,8 +815,8 @@
           "eposnowTransactionsSummaryAll": "Resumen de transacciones Epos Now",
           "shopifyTransactionsSummaryAll": "Resumen de transacciones Shopify"
         },
-        "processingPrefix": "Procesando",
-        "processingSuffix": "informe. Se le enviará por correo en breve"
+        "processingPrefix": "Procesando el informe",
+        "processingSuffix": ". Se le enviará por correo en breve."
       },
       "users": {
         "title": "Usuarios",
@@ -1078,7 +1078,7 @@
         "submittingButton": "Por favor espere...",
         "loginAndContinue": "Iniciar sesión y continuar",
         "shopifyStoreLabel": "Su tienda Shopify",
-        "installButton": "Install app"
+        "installButton": "Instalar"
       },
       "resetPassword": {
         "title": "Restablecer contraseña",
@@ -1364,11 +1364,11 @@
     },
     "form": {
       "templateName": "Nombre de plantilla",
-      "templateNameHelper": "Template name helper",
+      "templateNameHelper": "Para uso interno; no será visible al exterior",
       "passDescription": "Descripción del pase",
-      "passDescriptionHelper": "Description helper",
+      "passDescriptionHelper": "Se usará como descripción de los pases que se generen a partir de esta plantilla. Si desea personalizar la descripción de cada pase, añada la descripción en los campos siguientes",
       "icon": "Icono",
-      "iconHelper": "Icon helper",
+      "iconHelper": "El icono debe estar en formato cuadrado",
       "passTypeId": "ID de tipo de pase",
       "passStyle": "Estilo de pase",
       "disableAutoPush": "Disable auto push",
@@ -1411,8 +1411,8 @@
       "confirmMessage": "¿Está seguro de que desea eliminar esta plantilla?",
       "warningTitle": "Advertencia",
       "warningMessage": "Todos los pases de esta plantilla se eliminarán de forma permanente. Esta acción no se puede deshacer.",
-      "cancelButton": "Cancel",
-      "confirmButton": "Delete"
+      "cancelButton": "Cancelar",
+      "confirmButton": "Eliminar"
     },
     "detail": {
       "analytics": "Analítica",

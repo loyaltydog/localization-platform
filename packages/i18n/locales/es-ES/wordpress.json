@@ -77,7 +77,7 @@
         "whenEnabledAllAvailablePointsAre": "Cuando se habilita, todos los puntos disponibles se aplican automáticamente como descuento. Los clientes pueden ver esto en su carrito.",
         "pointsValue": "Valor de puntos",
         "currencyPerPoint": "moneda por punto",
-        "eG001Means100": "por ejemplo, 0,01 significa 100 puntos = $1,00 USD de descuento. Rango: 0.001–1.0.",
+        "eG001Means100": "por ejemplo, 0,01 significa 100 puntos = $1,00 USD de descuento. Rango: 0,001–1,0.",
         "emailNotifications": "Notificaciones por correo electrónico",
         "controlWhichTransactionalEmailsCustomersReceive": "Controla qué correos electrónicos transaccionales reciben los clientes de tu programa de fidelización.",
         "tierChangeEmails": "Correos de cambio de nivel",
