@@ -815,8 +815,8 @@
           "eposnowTransactionsSummaryAll": "Resumo de transações do EposNow para todos os programas",
           "shopifyTransactionsSummaryAll": "Resumo de transações do Shopify para todos os programas"
         },
-        "processingPrefix": "A processar",
-        "processingSuffix": "relatório. Será enviado por e-mail em breve"
+        "processingPrefix": "A processar o relatório",
+        "processingSuffix": ". Será enviado por e-mail em breve."
       },
       "users": {
         "title": "Utilizadores",
@@ -1078,7 +1078,7 @@
         "submittingButton": "Aguarde...",
         "loginAndContinue": "Iniciar sessão e continuar",
         "shopifyStoreLabel": "A sua loja Shopify",
-        "installButton": "Install app"
+        "installButton": "Instalar"
       },
       "resetPassword": {
         "title": "Redefinir palavra-passe",
@@ -1364,11 +1364,11 @@
     },
     "form": {
       "templateName": "Nome do modelo",
-      "templateNameHelper": "Template name helper",
+      "templateNameHelper": "Para uso interno; não ficará visível para o exterior",
       "passDescription": "Descrição do passe",
-      "passDescriptionHelper": "Description helper",
+      "passDescriptionHelper": "Será utilizada como descrição dos passes gerados a partir deste modelo. Se pretender personalizar a descrição de cada passe, adicione a descrição nos campos abaixo",
       "icon": "Ícone",
-      "iconHelper": "Icon helper",
+      "iconHelper": "O ícone tem de estar em formato quadrado",
       "passTypeId": "ID do tipo de passe",
       "passStyle": "Estilo do passe",
       "disableAutoPush": "Disable auto push",
@@ -1411,8 +1411,8 @@
       "confirmMessage": "Tem a certeza de que pretende eliminar este modelo?",
       "warningTitle": "Aviso",
       "warningMessage": "Todos os passes deste modelo serão eliminados permanentemente. Esta ação não pode ser anulada.",
-      "cancelButton": "Cancel",
-      "confirmButton": "Delete"
+      "cancelButton": "Cancelar",
+      "confirmButton": "Eliminar"
     },
     "detail": {
       "analytics": "Análise",

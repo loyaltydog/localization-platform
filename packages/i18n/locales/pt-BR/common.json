@@ -825,8 +825,8 @@
           "eposnowTransactionsSummaryAll": "Resumo de Transações EposNow para todos os programas",
           "shopifyTransactionsSummaryAll": "Resumo de Transações Shopify para todos os programas"
         },
-        "processingPrefix": "Processando",
-        "processingSuffix": "relatório. Ele será enviado por e-mail em breve"
+        "processingPrefix": "Processando o relatório",
+        "processingSuffix": ". Ele será enviado por e-mail em breve."
       },
       "users": {
         "title": "Usuários",
@@ -1088,7 +1088,7 @@
         "submittingButton": "Aguarde...",
         "loginAndContinue": "Entrar e continuar",
         "shopifyStoreLabel": "Sua loja Shopify",
-        "installButton": "Install app"
+        "installButton": "Instalar"
       },
       "resetPassword": {
         "title": "Redefinir senha",
@@ -1374,11 +1374,11 @@
     },
     "form": {
       "templateName": "Nome do template",
-      "templateNameHelper": "Template name helper",
+      "templateNameHelper": "Para uso interno; não ficará visível externamente",
       "passDescription": "Descrição do passe",
-      "passDescriptionHelper": "Description helper",
+      "passDescriptionHelper": "Será usada como descrição dos passes gerados a partir deste modelo. Se quiser personalizar a descrição de cada passe, adicione a descrição nos campos abaixo",
       "icon": "Ícone",
-      "iconHelper": "Icon helper",
+      "iconHelper": "O ícone precisa estar em formato quadrado",
       "passTypeId": "ID do tipo de pass",
       "passStyle": "Estilo do pass",
       "disableAutoPush": "Disable auto push",
@@ -1421,8 +1421,8 @@
       "confirmMessage": "Tem certeza que deseja excluir este template?",
       "warningTitle": "Aviso",
       "warningMessage": "Todos os passes deste modelo serão excluídos permanentemente. Esta ação não pode ser desfeita.",
-      "cancelButton": "Cancel",
-      "confirmButton": "Delete"
+      "cancelButton": "Cancelar",
+      "confirmButton": "Excluir"
     },
     "detail": {
       "analytics": "Análises",
