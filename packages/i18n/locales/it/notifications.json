@@ -3,7 +3,7 @@
     "title": "Punti guadagnati!"
   },
   "rewardUnlocked": {
-    "title": "Premio sbloccata!",
+    "title": "Premio sbloccato!",
     "body": "Hai sbloccato {{rewardName}}! Mostra questo documento alla cassa per riscattarlo."
   },
   "rewardExpiring": {
@@ -24,7 +24,7 @@
     "pointsEarned": "Hai guadagnato {{points}} presso {{merchantName}}! Bilancio: {{balance}} punti",
     "rewardReady": "{{memberName}}, il tuo premio è pronto! {{rewardName}} - mostralo alla cassa",
     "rewardExpiring": "Non dimenticare! Il tuo {{rewardName}} scade il {{expiryDate}}. Visita presto {{merchantName}}!",
-    "birthdayReward": "Buon compleanno {{memberName}}! {{merchantName}} ha un regalo per te. Controlla le tue premi!",
+    "birthdayReward": "Buon compleanno {{memberName}}! {{merchantName}} ha un regalo per te. Controlla i tuoi premi!",
     "tierUpgrade": "Congratulazioni {{memberName}}! Sei diventato {{tierName}} presso {{merchantName}}. Goditi i tuoi nuovi vantaggi!",
     "pointsExpiring": "punti {{points}} con scadenza {{expiryDate}} presso {{merchantName}}. Usali prima che finiscano!",
     "inactivityReminder": "Ci manchi {{memberName}}! Hai {{points}} presso {{merchantName}}. Vieni a trovarci!",
@@ -41,7 +41,7 @@
       "body": "Hai guadagnato {{points}} punti. Equilibrio: {{balance}}"
     },
     "rewardReady": {
-      "title": "Premio pronta!",
+      "title": "Premio pronto!",
       "body": "{{rewardName}} è pronto per essere riscattato"
     },
     "rewardExpiring": {
