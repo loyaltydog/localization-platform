@@ -38,7 +38,16 @@
     "shopify": "Shopify",
     "clover": "Clover",
     "loyalty": "Loyalty",
-    "lightspeed": "Lightspeed"
+    "lightspeed": "Lightspeed",
+    "giftCardActivate": "Activate",
+    "giftCardIssue": "Issue",
+    "giftCardRedeem": "Redeem",
+    "giftCardRefund": "Refund",
+    "giftCardReload": "Reload",
+    "giftCardReport": "Business report",
+    "giftCardSearch": "Search",
+    "giftCardSuspend": "Suspend",
+    "giftCardVoid": "Void"
   },
   "actions": {
     "save": "Save",
@@ -435,7 +444,11 @@
           "heading": "Edit Benefit"
         }
       },
-      "iconAlt": "icon"
+      "iconAlt": "icon",
+      "goLive": "Go live",
+      "goLiveDone": "This programme is live.",
+      "goLiveFailed": "The programme could not go live. Try again.",
+      "shareNotOpen": "Members cannot join from this link until the programme goes live."
     },
     "customers": {
       "firstName": "First Name",
@@ -2092,7 +2105,12 @@
         "iconLabel": "Icon",
         "name": "Name",
         "description": "Description",
-        "giftCard": "Gift Card"
+        "giftCard": "Gift Card",
+        "linkError": "Could not create a link code. Please try again.",
+        "linkExpired": "This code has expired. Request a new code to link your till.",
+        "linkExpires": "Expires at {{time}}",
+        "linkInstruction": "Enter this code on the EPOS Now till within 15 minutes.",
+        "linkTill": "Link an EPOS Now till"
       },
       "new": {
         "title": "Gift Card Programme",
@@ -2118,6 +2136,13 @@
         "metaTitle": "New Programme",
         "heading": "New Programme"
       }
+    },
+    "customerTerms": {
+      "helper": "Required before you can issue, activate or sell a gift card. The wallet pass shows this link. You write these terms. LoyaltyDog does not supply them.",
+      "label": "Customer Terms link",
+      "noticeBody": "Add a link to your Customer Terms before you issue, activate or sell a gift card. You write these terms. LoyaltyDog does not supply them.",
+      "noticeLink": "Add the link",
+      "noticeTitle": "Gift cards cannot be issued yet."
     }
   },
   "programs": {
@@ -2740,7 +2765,12 @@
         "pointsResetQueued": "Points reset queued. Balances clear within seconds; wallets follow over a few minutes."
       },
       "integrationDeleteAlert": "Integration Deletes",
-      "integrationDeleteAlertLabel": "Email the account owner when EPOS Now, Shopify or Clover deletes a member's profile"
+      "integrationDeleteAlertLabel": "Email the account owner when EPOS Now, Shopify or Clover deletes a member's profile",
+      "invalidRatio": "Enter a finite number greater than or equal to 0.",
+      "ratioChanged": "The conversion ratio has changed. Reload the page and review it before saving.",
+      "zeroRatioAccept": "I understand and accept that customers will earn no points on purchases.",
+      "zeroRatioRequired": "Confirm that you accept a conversion ratio of 0 before saving.",
+      "zeroRatioWarning": "With a conversion ratio of 0, customers earn no points on purchases."
     }
   },
   "managersPortal": {
@@ -2988,6 +3018,48 @@
         "send": "Send",
         "cancel": "Cancel"
       }
+    },
+    "history": {
+      "actors": {
+        "member": "The customer",
+        "staff": "LoyaltyDog staff",
+        "staffNamed": "{{name}} (LoyaltyDog staff)",
+        "system": "Automatic",
+        "unknownUser": "Former user"
+      },
+      "columns": {
+        "action": "Action",
+        "by": "By",
+        "customer": "Customer",
+        "reason": "Reason",
+        "when": "When"
+      },
+      "customerTitle": "Deletion history",
+      "description": "When customers were deleted, reinstated or permanently deleted, and who did it.",
+      "empty": "No deletions or reinstatements yet.",
+      "events": {
+        "deleted": "Moved to bin",
+        "permanently_deleted": "Permanently deleted",
+        "restored": "Reinstated",
+        "unlinked": "Profile deleted in {{provider}} (customer kept)"
+      },
+      "partial": "Showing the latest {{shown}} of {{total}} entries.",
+      "permanentlyDeletedCustomer": "Permanently deleted customer",
+      "reasons": {
+        "erasure_request": "Customer's request (GDPR erasure)",
+        "operational": "Housekeeping",
+        "unknown": "Unknown"
+      },
+      "sources": {
+        "api": "API",
+        "dashboard": "Dashboard",
+        "integration": "Integration",
+        "retention": "Retention period ended",
+        "self_service": "Self-service"
+      },
+      "tab": "History",
+      "title": "Deletion history",
+      "viewAll": "View all"
     }
   },
   "broadcast": {
@@ -3722,6 +3794,12 @@
       "save": "Save",
       "saveAndClose": "Save & Close",
       "cancel": "Cancel"
+    },
+    "validation": {
+      "heading": "Fix these fields before saving:",
+      "fieldValue": "Use text, a number or a date.",
+      "stamps": "Use an even number from 2 to 12.",
+      "invalidChoice": "Choose one of the following options: {{options}}."
     }
   },
   "offerDesign": {
@@ -3829,5 +3907,9 @@
         "saving": "Saving…"
       }
     }
+  },
+  "passLinkUnavailable": {
+    "message": "Open your pass in Apple Wallet or Google Wallet, or contact the shop for help.",
+    "title": "This link no longer works"
   }
 }

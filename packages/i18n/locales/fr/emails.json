@@ -562,5 +562,8 @@
     "ready": {
       "subject": "Votre bon est prêt ! 🎁"
     }
+  },
+  "legacy_push_opt_out": {
+    "line": "Arrêter les offres : voir le verso du passe"
   }
 }

@@ -48,7 +48,16 @@
     "shopify": "Shopify",
     "clover": "Clover",
     "loyalty": "Fedeltà",
-    "lightspeed": "Lightspeed"
+    "lightspeed": "Lightspeed",
+    "giftCardActivate": "Attiva",
+    "giftCardIssue": "Emetti",
+    "giftCardRedeem": "Riscatta",
+    "giftCardRefund": "Rimborsa",
+    "giftCardReload": "Ricarica",
+    "giftCardReport": "Rapporto aziendale",
+    "giftCardSearch": "Cerca",
+    "giftCardSuspend": "Sospendi",
+    "giftCardVoid": "Annulla"
   },
   "actions": {
     "save": "Salva",
@@ -1545,7 +1554,11 @@
           "heading": "Modifica Vantaggio"
         }
       },
-      "iconAlt": "Icona programma"
+      "iconAlt": "Icona programma",
+      "goLive": "Pubblica",
+      "goLiveDone": "Questo programma è attivo.",
+      "goLiveFailed": "Il programma non è riuscito ad andare online. Riprova.",
+      "shareNotOpen": "I membri non possono iscriversi da questo link finché il programma non è attivo."
     },
     "customers": {
       "firstName": "Nome",
@@ -2102,7 +2115,12 @@
         "iconLabel": "Icona",
         "name": "Nome",
         "description": "Descrizione",
-        "giftCard": "Buono Regalo"
+        "giftCard": "Buono Regalo",
+        "linkError": "Impossibile creare un codice di collegamento. Riprova.",
+        "linkExpired": "Questo codice è scaduto. Richiedi un nuovo codice per collegare la cassa.",
+        "linkExpires": "Scade alle {{time}}",
+        "linkInstruction": "Inserisci questo codice sulla cassa EPOS Now entro 15 minuti.",
+        "linkTill": "Collega una cassa EPOS Now"
       },
       "new": {
         "title": "Programma Buoni Regalo",
@@ -2128,6 +2146,13 @@
         "metaTitle": "Nuovo Programma",
         "heading": "Nuovo Programma"
       }
+    },
+    "customerTerms": {
+      "helper": "Obbligatorio prima di poter emettere, attivare o vendere una carta regalo. Il pass del wallet mostra questo link. Sei tu a scrivere questi termini. LoyaltyDog non li fornisce.",
+      "label": "Link ai termini per il cliente",
+      "noticeBody": "Aggiungi un link ai tuoi termini per il cliente prima di emettere, attivare o vendere una carta regalo. Sei tu a scrivere questi termini. LoyaltyDog non li fornisce.",
+      "noticeLink": "Aggiungi il link",
+      "noticeTitle": "Le carte regalo non possono ancora essere emesse."
     }
   },
   "programs": {
@@ -2750,7 +2775,12 @@
         "pointsResetQueued": "Azzeramento dei punti in coda. I saldi si svuotano in pochi secondi; i wallet si aggiornano nel giro di qualche minuto."
       },
       "integrationDeleteAlert": "Eliminazioni dell'integrazione",
-      "integrationDeleteAlertLabel": "Invia un'email al proprietario dell'account quando EPOS Now, Shopify o Clover elimina il profilo di un membro"
+      "integrationDeleteAlertLabel": "Invia un'email al proprietario dell'account quando EPOS Now, Shopify o Clover elimina il profilo di un membro",
+      "invalidRatio": "Inserisci un numero finito maggiore o uguale a 0.",
+      "ratioChanged": "Il rapporto di conversione è cambiato. Ricarica la pagina e controllalo prima di salvare.",
+      "zeroRatioAccept": "Comprendo e accetto che i clienti non guadagneranno punti sugli acquisti.",
+      "zeroRatioRequired": "Conferma di accettare un rapporto di conversione pari a 0 prima di salvare.",
+      "zeroRatioWarning": "Con un rapporto di conversione pari a 0, i clienti non guadagnano punti sugli acquisti."
     }
   },
   "managersPortal": {
@@ -2998,6 +3028,48 @@
         "send": "Invia",
         "cancel": "Annulla"
       }
+    },
+    "history": {
+      "actors": {
+        "member": "Il cliente",
+        "staff": "Personale LoyaltyDog",
+        "staffNamed": "{{name}} (personale LoyaltyDog)",
+        "system": "Automatico",
+        "unknownUser": "Utente precedente"
+      },
+      "columns": {
+        "action": "Azione",
+        "by": "Da",
+        "customer": "Cliente",
+        "reason": "Motivo",
+        "when": "Quando"
+      },
+      "customerTitle": "Cronologia eliminazioni",
+      "description": "Quando i clienti sono stati eliminati, ripristinati o eliminati definitivamente, e chi lo ha fatto.",
+      "empty": "Nessuna eliminazione o ripristino al momento.",
+      "events": {
+        "deleted": "Spostato nel Cestino",
+        "permanently_deleted": "Eliminato definitivamente",
+        "restored": "Ripristinato",
+        "unlinked": "Profilo eliminato in {{provider}} (cliente conservato)"
+      },
+      "partial": "Visualizzazione delle ultime {{shown}} voci su {{total}}.",
+      "permanentlyDeletedCustomer": "Cliente eliminato definitivamente",
+      "reasons": {
+        "erasure_request": "Richiesta del cliente (cancellazione GDPR)",
+        "operational": "Manutenzione",
+        "unknown": "Sconosciuto"
+      },
+      "sources": {
+        "api": "API",
+        "dashboard": "Cruscotto",
+        "integration": "Integrazione",
+        "retention": "Periodo di conservazione terminato",
+        "self_service": "Self-service"
+      },
+      "tab": "Cronologia",
+      "title": "Cronologia eliminazioni",
+      "viewAll": "Vedi tutto"
     }
   },
   "broadcast": {
@@ -3732,6 +3804,12 @@
       "save": "Salva",
       "saveAndClose": "Salva e chiudi",
       "cancel": "Annulla"
+    },
+    "validation": {
+      "heading": "Correggi questi campi prima di salvare:",
+      "fieldValue": "Usa testo, un numero o una data.",
+      "stamps": "Usa un numero pari da 2 a 12.",
+      "invalidChoice": "Scegli una delle seguenti opzioni: {{options}}."
     }
   },
   "offerDesign": {
@@ -3829,5 +3907,9 @@
         "saving": "Salvataggio…"
       }
     }
+  },
+  "passLinkUnavailable": {
+    "message": "Apri il pass in Apple Wallet o Google Wallet, oppure contatta il negozio per assistenza.",
+    "title": "Questo link non funziona più"
   }
 }

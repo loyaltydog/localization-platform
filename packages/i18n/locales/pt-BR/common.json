@@ -48,7 +48,16 @@
     "shopify": "Shopify",
     "clover": "Clover",
     "loyalty": "Fidelidade",
-    "lightspeed": "Lightspeed"
+    "lightspeed": "Lightspeed",
+    "giftCardActivate": "Ativar",
+    "giftCardIssue": "Emitir",
+    "giftCardRedeem": "Resgatar",
+    "giftCardRefund": "Reembolsar",
+    "giftCardReload": "Recarregar",
+    "giftCardReport": "Relatório comercial",
+    "giftCardSearch": "Pesquisar",
+    "giftCardSuspend": "Suspender",
+    "giftCardVoid": "Anular"
   },
   "actions": {
     "save": "Salvar",
@@ -1545,7 +1554,11 @@
           "heading": "Editar Benefício"
         }
       },
-      "iconAlt": "ícone"
+      "iconAlt": "ícone",
+      "goLive": "Publicar",
+      "goLiveDone": "Este programa está no ar.",
+      "goLiveFailed": "O programa não pôde ser publicado. Tente novamente.",
+      "shareNotOpen": "Os membros não podem entrar por este link até o programa ser publicado."
     },
     "customers": {
       "firstName": "Nome",
@@ -2102,7 +2115,12 @@
         "iconLabel": "Ícone",
         "name": "Nome",
         "description": "Descrição",
-        "giftCard": "Cartão-Presente"
+        "giftCard": "Cartão-Presente",
+        "linkError": "Não foi possível criar um código de vinculação. Tente novamente.",
+        "linkExpired": "Este código expirou. Solicite um novo código para vincular seu caixa.",
+        "linkExpires": "Expira às {{time}}",
+        "linkInstruction": "Digite este código no caixa EPOS Now em até 15 minutos.",
+        "linkTill": "Vincular um caixa EPOS Now"
       },
       "new": {
         "title": "Programa de Cartão-Presente",
@@ -2128,6 +2146,13 @@
         "metaTitle": "Novo Programa",
         "heading": "Novo Programa"
       }
+    },
+    "customerTerms": {
+      "helper": "Obrigatório antes de emitir, ativar ou vender um cartão-presente. O passe da carteira mostra este link. Você redige estes termos. O LoyaltyDog não os fornece.",
+      "label": "Link dos termos do cliente",
+      "noticeBody": "Adicione um link para os seus termos do cliente antes de emitir, ativar ou vender um cartão-presente. Você redige estes termos. O LoyaltyDog não os fornece.",
+      "noticeLink": "Adicionar o link",
+      "noticeTitle": "Os cartões-presente ainda não podem ser emitidos."
     }
   },
   "programs": {
@@ -2750,7 +2775,12 @@
         "pointsResetQueued": "Redefinição de pontos na fila. Os saldos são zerados em segundos; as carteiras acompanham em alguns minutos."
       },
       "integrationDeleteAlert": "Exclusões da integração",
-      "integrationDeleteAlertLabel": "Enviar e-mail ao proprietário da conta quando EPOS Now, Shopify ou Clover excluir o perfil de um membro"
+      "integrationDeleteAlertLabel": "Enviar e-mail ao proprietário da conta quando EPOS Now, Shopify ou Clover excluir o perfil de um membro",
+      "invalidRatio": "Digite um número finito maior ou igual a 0.",
+      "ratioChanged": "A taxa de conversão mudou. Recarregue a página e revise-a antes de salvar.",
+      "zeroRatioAccept": "Entendo e aceito que os clientes não ganharão pontos nas compras.",
+      "zeroRatioRequired": "Confirme que você aceita uma taxa de conversão de 0 antes de salvar.",
+      "zeroRatioWarning": "Com uma taxa de conversão de 0, os clientes não ganham pontos nas compras."
     }
   },
   "managersPortal": {
@@ -2998,6 +3028,48 @@
         "send": "Enviar",
         "cancel": "Cancelar"
       }
+    },
+    "history": {
+      "actors": {
+        "member": "O cliente",
+        "staff": "Equipe LoyaltyDog",
+        "staffNamed": "{{name}} (equipe LoyaltyDog)",
+        "system": "Automático",
+        "unknownUser": "Usuário anterior"
+      },
+      "columns": {
+        "action": "Ação",
+        "by": "Por",
+        "customer": "Cliente",
+        "reason": "Motivo",
+        "when": "Quando"
+      },
+      "customerTitle": "Histórico de exclusões",
+      "description": "Quando os clientes foram excluídos, restaurados ou excluídos permanentemente, e quem fez isso.",
+      "empty": "Ainda não há exclusões nem restaurações.",
+      "events": {
+        "deleted": "Movido para a Lixeira",
+        "permanently_deleted": "Excluído permanentemente",
+        "restored": "Restaurado",
+        "unlinked": "Perfil excluído em {{provider}} (cliente mantido)"
+      },
+      "partial": "Mostrando as {{shown}} entradas mais recentes de {{total}}.",
+      "permanentlyDeletedCustomer": "Cliente excluído permanentemente",
+      "reasons": {
+        "erasure_request": "Solicitação do cliente (apagamento GDPR)",
+        "operational": "Manutenção",
+        "unknown": "Desconhecido"
+      },
+      "sources": {
+        "api": "API",
+        "dashboard": "Painel de controle",
+        "integration": "Integração",
+        "retention": "Período de retenção encerrado",
+        "self_service": "Autoatendimento"
+      },
+      "tab": "Histórico",
+      "title": "Histórico de exclusões",
+      "viewAll": "Ver tudo"
     }
   },
   "broadcast": {
@@ -3732,6 +3804,12 @@
       "save": "Salvar",
       "saveAndClose": "Salvar e Fechar",
       "cancel": "Cancelar"
+    },
+    "validation": {
+      "heading": "Corrija estes campos antes de salvar:",
+      "fieldValue": "Use texto, um número ou uma data.",
+      "stamps": "Use um número par de 2 a 12.",
+      "invalidChoice": "Escolha uma das seguintes opções: {{options}}."
     }
   },
   "offerDesign": {
@@ -3829,5 +3907,9 @@
         "saving": "Salvando…"
       }
     }
+  },
+  "passLinkUnavailable": {
+    "message": "Abra seu passe no Apple Wallet ou no Google Wallet, ou entre em contato com a loja para obter ajuda.",
+    "title": "Este link não funciona mais"
   }
 }
