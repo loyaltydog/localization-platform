@@ -562,5 +562,8 @@
     "ready": {
       "subject": "O seu voucher está pronto! 🎁"
     }
+  },
+  "legacy_push_opt_out": {
+    "line": "Parar ofertas: ver o verso do passe"
   }
 }

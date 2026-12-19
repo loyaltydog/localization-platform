@@ -562,5 +562,8 @@
     "ready": {
       "subject": "¡Tu vale está listo! 🎁"
     }
+  },
+  "legacy_push_opt_out": {
+    "line": "Dejar de recibir ofertas: consulte el reverso del pase"
   }
 }

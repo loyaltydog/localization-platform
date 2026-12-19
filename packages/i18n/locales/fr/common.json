@@ -38,7 +38,16 @@
     "shopify": "Shopify",
     "clover": "Clover",
     "loyalty": "Fidélité",
-    "lightspeed": "Lightspeed"
+    "lightspeed": "Lightspeed",
+    "giftCardActivate": "Activer",
+    "giftCardIssue": "Émettre",
+    "giftCardRedeem": "Utiliser",
+    "giftCardRefund": "Rembourser",
+    "giftCardReload": "Recharger",
+    "giftCardReport": "Rapport d'activité",
+    "giftCardSearch": "Rechercher",
+    "giftCardSuspend": "Suspendre",
+    "giftCardVoid": "Annuler"
   },
   "actions": {
     "save": "Enregistrer",
@@ -1535,7 +1544,11 @@
           "heading": "Modifier l'avantage"
         }
       },
-      "iconAlt": "icône"
+      "iconAlt": "icône",
+      "goLive": "Mettre en ligne",
+      "goLiveDone": "Ce programme est en ligne.",
+      "goLiveFailed": "Le programme n'a pas pu être mis en ligne. Réessayez.",
+      "shareNotOpen": "Les membres ne peuvent pas s'inscrire depuis ce lien tant que le programme n'est pas en ligne."
     },
     "customers": {
       "firstName": "Prénom",
@@ -2092,7 +2105,12 @@
         "iconLabel": "Icône",
         "name": "Nom",
         "description": "Description",
-        "giftCard": "Carte Cadeau"
+        "giftCard": "Carte Cadeau",
+        "linkError": "Impossible de créer un code de liaison. Veuillez réessayer.",
+        "linkExpired": "Ce code a expiré. Demandez un nouveau code pour lier votre caisse.",
+        "linkExpires": "Expire à {{time}}",
+        "linkInstruction": "Saisissez ce code sur la caisse EPOS Now dans les 15 minutes.",
+        "linkTill": "Lier une caisse EPOS Now"
       },
       "new": {
         "title": "Programme de Cartes Cadeaux",
@@ -2118,6 +2136,13 @@
         "metaTitle": "Nouveau Programme",
         "heading": "Nouveau Programme"
       }
+    },
+    "customerTerms": {
+      "helper": "Obligatoire avant de pouvoir émettre, activer ou vendre une carte cadeau. Le passe wallet affiche ce lien. Vous rédigez ces conditions. LoyaltyDog ne les fournit pas.",
+      "label": "Lien vers les conditions clients",
+      "noticeBody": "Ajoutez un lien vers vos conditions clients avant d'émettre, d'activer ou de vendre une carte cadeau. Vous rédigez ces conditions. LoyaltyDog ne les fournit pas.",
+      "noticeLink": "Ajouter le lien",
+      "noticeTitle": "Les cartes cadeaux ne peuvent pas encore être émises."
     }
   },
   "programs": {
@@ -2740,7 +2765,12 @@
         "pointsResetQueued": "Remise à zéro des points mise en file d'attente. Les soldes sont vidés en quelques secondes ; les wallets suivent en quelques minutes."
       },
       "integrationDeleteAlert": "Suppressions d'intégration",
-      "integrationDeleteAlertLabel": "Envoyer un e-mail au propriétaire du compte lorsque EPOS Now, Shopify ou Clover supprime le profil d'un membre"
+      "integrationDeleteAlertLabel": "Envoyer un e-mail au propriétaire du compte lorsque EPOS Now, Shopify ou Clover supprime le profil d'un membre",
+      "invalidRatio": "Saisissez un nombre fini supérieur ou égal à 0.",
+      "ratioChanged": "Le ratio de conversion a changé. Rechargez la page et vérifiez-le avant d'enregistrer.",
+      "zeroRatioAccept": "Je comprends et j'accepte que les clients ne gagneront aucun point sur les achats.",
+      "zeroRatioRequired": "Confirmez que vous acceptez un ratio de conversion de 0 avant d'enregistrer.",
+      "zeroRatioWarning": "Avec un ratio de conversion de 0, les clients ne gagnent aucun point sur les achats."
     }
   },
   "managersPortal": {
@@ -2988,6 +3018,48 @@
         "send": "Envoyer",
         "cancel": "Annuler"
       }
+    },
+    "history": {
+      "actors": {
+        "member": "Le client",
+        "staff": "Personnel LoyaltyDog",
+        "staffNamed": "{{name}} (personnel LoyaltyDog)",
+        "system": "Automatique",
+        "unknownUser": "Ancien utilisateur"
+      },
+      "columns": {
+        "action": "Action",
+        "by": "Par",
+        "customer": "Client",
+        "reason": "Motif",
+        "when": "Quand"
+      },
+      "customerTitle": "Historique des suppressions",
+      "description": "Quand les clients ont été supprimés, restaurés ou définitivement supprimés, et qui l'a fait.",
+      "empty": "Aucune suppression ni restauration pour le moment.",
+      "events": {
+        "deleted": "Déplacé vers la corbeille",
+        "permanently_deleted": "Supprimé définitivement",
+        "restored": "Restauré",
+        "unlinked": "Profil supprimé dans {{provider}} (client conservé)"
+      },
+      "partial": "Affichage des {{shown}} dernières entrées sur {{total}}.",
+      "permanentlyDeletedCustomer": "Client définitivement supprimé",
+      "reasons": {
+        "erasure_request": "Demande du client (effacement GDPR)",
+        "operational": "Gestion courante",
+        "unknown": "Inconnu"
+      },
+      "sources": {
+        "api": "API",
+        "dashboard": "Tableau de bord",
+        "integration": "Intégration",
+        "retention": "Période de conservation terminée",
+        "self_service": "Libre-service"
+      },
+      "tab": "Historique",
+      "title": "Historique des suppressions",
+      "viewAll": "Tout afficher"
     }
   },
   "broadcast": {
@@ -3829,5 +3901,9 @@
         "saving": "Enregistrement…"
       }
     }
+  },
+  "passLinkUnavailable": {
+    "message": "Ouvrez votre passe dans Apple Wallet ou Google Wallet, ou contactez le magasin pour obtenir de l'aide.",
+    "title": "Ce lien ne fonctionne plus"
   }
 }
