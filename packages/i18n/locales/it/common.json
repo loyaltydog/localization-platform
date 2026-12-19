@@ -825,8 +825,8 @@
           "eposnowTransactionsSummaryAll": "Riepilogo transazioni EposNow per tutti i programmi",
           "shopifyTransactionsSummaryAll": "Riepilogo transazioni Shopify per tutti i programmi"
         },
-        "processingPrefix": "Elaborazione del",
-        "processingSuffix": "report. Ti verrà inviato via e-mail a breve"
+        "processingPrefix": "Elaborazione del report",
+        "processingSuffix": ". Ti verrà inviato via e-mail a breve."
       },
       "users": {
         "title": "Utenti",
@@ -1088,7 +1088,7 @@
         "submittingButton": "Attendi...",
         "loginAndContinue": "Accedi e continua",
         "shopifyStoreLabel": "Il tuo negozio Shopify",
-        "installButton": "Install app"
+        "installButton": "Installa"
       },
       "resetPassword": {
         "title": "Reimposta password",
@@ -1374,11 +1374,11 @@
     },
     "form": {
       "templateName": "Nome modello",
-      "templateNameHelper": "Template name helper",
+      "templateNameHelper": "Per uso interno, non sarà visibile all'esterno",
       "passDescription": "Descrizione del pass",
-      "passDescriptionHelper": "Description helper",
+      "passDescriptionHelper": "Verrà usata come descrizione delle tessere generate da questo modello. Se vuoi personalizzare la descrizione di ogni tessera, aggiungi la descrizione nei campi sotto",
       "icon": "Icona",
-      "iconHelper": "Icon helper",
+      "iconHelper": "L'icona deve essere in formato quadrato",
       "passTypeId": "ID tipo tessera",
       "passStyle": "Stile tessera",
       "disableAutoPush": "Disable auto push",
@@ -1421,8 +1421,8 @@
       "confirmMessage": "Sei sicuro di voler eliminare questo modello?",
       "warningTitle": "Avvertenza",
       "warningMessage": "Tutti i pass di questo modello verranno eliminati in modo permanente. Questa azione non può essere annullata.",
-      "cancelButton": "Cancel",
-      "confirmButton": "Delete"
+      "cancelButton": "Annulla",
+      "confirmButton": "Elimina"
     },
     "detail": {
       "analytics": "Analytics",

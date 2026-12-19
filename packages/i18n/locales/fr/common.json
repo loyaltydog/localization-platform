@@ -815,8 +815,8 @@
           "eposnowTransactionsSummaryAll": "Résumé des transactions EposNow pour tous les programmes",
           "shopifyTransactionsSummaryAll": "Résumé des transactions Shopify pour tous les programmes"
         },
-        "processingPrefix": "Traitement du",
-        "processingSuffix": "rapport. Il vous sera envoyé par e-mail sous peu"
+        "processingPrefix": "Traitement du rapport",
+        "processingSuffix": ". Il vous sera envoyé par e-mail sous peu."
       },
       "users": {
         "title": "Utilisateurs",
@@ -1078,7 +1078,7 @@
         "submittingButton": "Veuillez patienter...",
         "loginAndContinue": "Se connecter et continuer",
         "shopifyStoreLabel": "Votre boutique Shopify",
-        "installButton": "Install app"
+        "installButton": "Installer"
       },
       "resetPassword": {
         "title": "Réinitialiser le mot de passe",
@@ -1364,11 +1364,11 @@
     },
     "form": {
       "templateName": "Nom du modèle",
-      "templateNameHelper": "Template name helper",
+      "templateNameHelper": "Pour un usage interne, invisible de l'extérieur",
       "passDescription": "Description de la carte",
-      "passDescriptionHelper": "Description helper",
+      "passDescriptionHelper": "Servira de description pour les cartes générées à partir de ce modèle. Si vous voulez personnaliser la description de chaque carte, ajoutez la description dans les champs ci-dessous",
       "icon": "Icône",
-      "iconHelper": "Icon helper",
+      "iconHelper": "L'icône doit être au format carré",
       "passTypeId": "ID du type de passage",
       "passStyle": "Style du passage",
       "disableAutoPush": "Disable auto push",
@@ -1411,8 +1411,8 @@
       "confirmMessage": "Êtes-vous sûr de vouloir supprimer ce modèle ?",
       "warningTitle": "Avertissement",
       "warningMessage": "Toutes les cartes de ce modèle seront définitivement supprimées. Cette action est irréversible.",
-      "cancelButton": "Cancel",
-      "confirmButton": "Delete"
+      "cancelButton": "Annuler",
+      "confirmButton": "Supprimer"
     },
     "detail": {
       "analytics": "Analyses",
