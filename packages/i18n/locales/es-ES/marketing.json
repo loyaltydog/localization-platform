@@ -11,7 +11,7 @@
     "trial": "Iniciar prueba"
   },
   "pricing": {
-    "amount": "$29",
+    "amount": "$29 USD",
     "period": "/mes",
     "disclaimer": "Prueba gratuita de 30 días. Se requiere tarjeta. Cancelad en cualquier momento a través de Stripe.",
     "channel_note": "Socios de canal — facturación por su parte. Consultad el mercado de aplicaciones del socio para conocer el precio."
@@ -24,7 +24,7 @@
       },
       "charge": {
         "q": "¿Cuándo se me cobra?",
-        "a": "Vuestra tarjeta se autoriza hoy (sin cargo), y el primer cargo de $29 ocurre 30 días después del registro a menos que canceléis antes."
+        "a": "Vuestra tarjeta se autoriza hoy (sin cargo), y el primer cargo de $29 USD ocurre 30 días después del registro a menos que canceléis antes."
       }
     }
   },
