@@ -594,7 +594,7 @@
     "publicKey": "Chiave pubblica",
     "privateKey": "Chiave privata",
     "info": "INFO",
-    "placeholderInfo": "Puoi usare segnaposti ovunque nella tua tessera usando ${Nome}. Al titolare della tessera verrà richiesto di compilare i segnaposti quando crea una tessera se non hanno un valore predefinito. Puoi anche usare alcuni segnaposti predefiniti, vedi l'elenco sottostante.",
+    "placeholderInfo": "Puoi usare segnaposti ovunque nella tua tessera usando ${Name}. Al titolare della tessera verrà richiesto di compilare i segnaposti quando crea una tessera se non hanno un valore predefinito. Puoi anche usare alcuni segnaposti predefiniti, vedi l'elenco sottostante.",
     "displayName": "Nome visualizzato",
     "defaultValue": "Valore predefinito",
     "settings": "Impostazioni",

@@ -203,7 +203,7 @@
     "redemption_step_3": "Apresente o seu passe no momento da compra para resgatar o seu vale.",
     "voucher_restriction": "Nota: Este vale é válido apenas para utilização na loja.",
     "redemption_button": "Adicionar à carteira",
-    "help_contact": "Se precisar de ajuda para resgatar o seu voucher ou instalar o passe? Contacte-nos a qualquer momento em <a href=\"mailto:{{ programEmail }}\">{{{ programEmail }}</a>.",
+    "help_contact": "Se precisar de ajuda para resgatar o seu voucher ou instalar o passe? Contacte-nos a qualquer momento em <a href=\"mailto:{{ programEmail }}\">{{ programEmail }}</a>.",
     "closing_message": "Desfrute das suas compras!",
     "signoff": "Com os melhores cumprimentos,"
   },
@@ -219,7 +219,7 @@
     "redemption_step_3": "Mostre o seu passe no momento da compra para receber o seu vale de boas-vindas.",
     "voucher_restriction": "Nota: Este vale é válido apenas para utilização na loja.",
     "redemption_button": "Adicionar à carteira",
-    "help_contact": "Se precisar de ajuda para resgatar o seu voucher ou instalar o passe? Contacte-nos a qualquer momento em <a href=\"mailto:{{ programEmail }}\">{{{ programEmail }}</a>.",
+    "help_contact": "Se precisar de ajuda para resgatar o seu voucher ou instalar o passe? Contacte-nos a qualquer momento em <a href=\"mailto:{{ programEmail }}\">{{ programEmail }}</a>.",
     "closing_message": "Mais uma vez, obrigado por se juntar ao {{ programName }} - estamos entusiasmados por o ter connosco!",
     "signoff": "Com os melhores cumprimentos,"
   },
@@ -237,7 +237,7 @@
     "redemption_step_3": "Mostre o seu passe no momento da compra para resgatar o seu voucher de aniversário.",
     "voucher_restriction": "Nota: Este vale é válido apenas para utilização na loja.",
     "redemption_button": "Adicionar à carteira",
-    "help_contact": "Se precisar de ajuda para resgatar o seu voucher ou instalar o passe? Contacte-nos a qualquer momento em <a href=\"mailto:{{ programEmail }}\">{{{ programEmail }}</a>.",
+    "help_contact": "Se precisar de ajuda para resgatar o seu voucher ou instalar o passe? Contacte-nos a qualquer momento em <a href=\"mailto:{{ programEmail }}\">{{ programEmail }}</a>.",
     "birthday_wishes": "Desejo-vos um aniversário fantástico e um ano maravilhoso pela frente 🎂",
     "signoff": "Com os melhores cumprimentos,"
   },

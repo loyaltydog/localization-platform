@@ -108,7 +108,7 @@
     "welcome_message": "Benvenuti su <strong>LoyaltyDog</strong> - siamo sinceramente entusiasti che siate qui.",
     "acknowledgment": "Sappiamo che il vostro piatto è pieno, che il vostro tempo è poco e che avete un milione di cose da fare, per cui non faremo confusione.",
     "setup_call_heading": "Anticipate la folla!",
-    "setup_call_message": "<strong>Prenota una sessione di configurazione con me. Vi aiuterò a iniziare rapidamente.",
+    "setup_call_message": "<strong>Prenota una sessione di configurazione con me. Vi aiuterò a iniziare rapidamente.</strong>",
     "setup_call_button": "Prenota una telefonata di presentazione con me",
     "dashboard_access": "Ora è possibile effettuare il login e iniziare a esplorare la dashboard:",
     "dashboard_button": "Vai al cruscotto",
@@ -146,7 +146,7 @@
     "welcome_message": "Benvenuti su <strong>LoyaltyDog</strong> - siamo sinceramente entusiasti che siate qui.",
     "acknowledgment": "Sappiamo che il vostro piatto è pieno, che il vostro tempo è poco e che avete un milione di cose da fare, per cui non faremo confusione.",
     "setup_call_heading": "Anticipate la folla!",
-    "setup_call_message": "<strong>Prenota una sessione di configurazione con me. Vi aiuterò a iniziare rapidamente.",
+    "setup_call_message": "<strong>Prenota una sessione di configurazione con me. Vi aiuterò a iniziare rapidamente.</strong>",
     "setup_call_button": "Prenota una telefonata di presentazione con me",
     "dashboard_access": "Ora è possibile effettuare il login e iniziare a esplorare la dashboard:",
     "verify_button": "Verifica dell'e-mail",
@@ -256,7 +256,7 @@
     "footer_copyright": "2025 LoyaltyDog. Tutti i diritti riservati."
   },
   "transaction_summary": {
-    "subject": "{{ provider }}} Riepilogo transazioni",
+    "subject": "{{ provider }} Riepilogo transazioni",
     "message_1": "{{ provider }} Riepilogo delle transazioni per tutti i programmi",
     "message_2": "È possibile scaricare il rapporto dal seguente link",
     "download_link": "{{ url }}",

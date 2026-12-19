@@ -50,7 +50,7 @@
     "twoFactorRequired": "É necessária uma autenticação de dois factores.",
     "twoFactorInvalid": "Código de autenticação de dois factores inválido.",
     "notVerified": "A sua conta não foi verificada. Por favor, verifique o seu email para obter o link de verificação.",
-    "alreadyLoggedIn": "Você já está conectado.",
+    "alreadyLoggedIn": "Já tem a sessão iniciada.",
     "loginRequired": "Deve ter a sessão iniciada para continuar.",
     "not_authenticated": "Autenticação necessária",
     "invalid_token": "Token de autenticação inválido",
